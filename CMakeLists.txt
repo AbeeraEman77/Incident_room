@@ -93,8 +93,16 @@ target_link_libraries(incident_ui PUBLIC
 )
 incident_apply_warnings(incident_ui)
 
-add_executable(incident_room
+set(INCIDENT_ROOM_SOURCES
     src/main.cpp
+    src/resources/resources.qrc
+)
+if(WIN32)
+    list(APPEND INCIDENT_ROOM_SOURCES src/resources/incident_room.rc)
+endif()
+
+add_executable(incident_room WIN32
+    ${INCIDENT_ROOM_SOURCES}
 )
 target_link_libraries(incident_room PRIVATE
     incident_ui

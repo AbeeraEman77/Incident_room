@@ -1,12 +1,12 @@
-C:/Project/build/test_smoke_autogen/include/test_smoke.moc: C:/Project/tests/test_smoke.cpp \
-  C:/Project/build/test_smoke_autogen/moc_predefs.h \
-  C:/Project/src/core/AppInfo.h \
-  C:/Project/src/core/Challenge.h \
-  C:/Project/src/core/DatabaseManager.h \
-  C:/Project/src/core/GameManager.h \
-  C:/Project/src/core/ScoreManager.h \
-  C:/Project/src/ui/MainWindow.h \
-  C:/Project/src/ui/ToolboxPanel.h \
+C:/Projects/Incident_room/build/test_smoke_autogen/include/test_smoke.moc: C:/Projects/Incident_room/tests/test_smoke.cpp \
+  C:/Projects/Incident_room/build/test_smoke_autogen/moc_predefs.h \
+  C:/Projects/Incident_room/src/core/AppInfo.h \
+  C:/Projects/Incident_room/src/core/Challenge.h \
+  C:/Projects/Incident_room/src/core/DatabaseManager.h \
+  C:/Projects/Incident_room/src/core/GameManager.h \
+  C:/Projects/Incident_room/src/core/ScoreManager.h \
+  C:/Projects/Incident_room/src/ui/MainWindow.h \
+  C:/Projects/Incident_room/src/ui/ToolboxPanel.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QAbstractItemModel \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QDeadlineTimer \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QDir \

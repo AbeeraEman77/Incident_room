@@ -1,6 +1,6 @@
-C:/Project/build/incident_ui_autogen/YPKJ5OE7LN/moc_HexViewerWidget.cpp: C:/Project/src/ui/HexViewerWidget.h \
-  C:/Project/build/incident_ui_autogen/moc_predefs.h \
-  C:/Project/src/ui/Tool.h \
+C:/Projects/Incident_room/build/incident_ui_autogen/YPKJ5OE7LN/moc_HexViewerWidget.cpp: C:/Projects/Incident_room/src/ui/HexViewerWidget.h \
+  C:/Projects/Incident_room/build/incident_ui_autogen/moc_predefs.h \
+  C:/Projects/Incident_room/src/ui/Tool.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QString \
   C:/Qt/6.12.1/mingw_64/include/QtCore/q17memory.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/q20bit.h \

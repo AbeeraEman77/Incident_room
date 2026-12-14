@@ -1,17 +1,69 @@
 {
 	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
-	"BUILD_DIR" : "C:/Project/build/incident_ui_autogen",
-	"CMAKE_BINARY_DIR" : "C:/Project/build",
-	"CMAKE_CURRENT_BINARY_DIR" : "C:/Project/build",
-	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Project",
+	"BUILD_DIR" : "C:/Projects/Incident_room/build/incident_ui_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Projects/Incident_room/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Projects/Incident_room/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Projects/Incident_room",
 	"CMAKE_EXECUTABLE" : "C:/Qt/Tools/CMake_64/bin/cmake.exe",
 	"CMAKE_LIST_FILES" : 
 	[
-		"C:/Project/CMakeLists.txt",
-		"C:/Project/build/CMakeFiles/3.30.5/CMakeSystem.cmake",
+		"C:/Projects/Incident_room/CMakeLists.txt",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystem.cmake.in",
+		"C:/Projects/Incident_room/build/CMakeFiles/3.30.5/CMakeSystem.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake",
-		"C:/Project/build/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Determine-CXX.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerId.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCompilerIdDetection.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ADSP-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMCC-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/ARMClang-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/AppleClang-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompilerInternal.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Borland-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Clang-DetermineCompilerInternal.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Compaq-CXX-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Cray-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CrayClang-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Embarcadero-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Fujitsu-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/FujitsuClang-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GHS-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-CXX-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/HP-CXX-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IAR-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMClang-CXX-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Intel-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IntelLLVM-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/LCC-CXX-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/MSVC-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVHPC-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/NVIDIA-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OpenWatcom-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/OrangeC-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PGI-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/PathScale-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SCO-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/SunPro-CXX-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TI-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/TIClang-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Tasking-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/VisualAge-CXX-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/Watcom-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XL-CXX-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/XLClang-CXX-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/zOS-CXX-DetermineCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/IBMCPP-CXX-DetermineVersionInternal.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindBinUtils.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-FindBinUtils.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in",
+		"C:/Projects/Incident_room/build/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInformation.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeGenericSystem.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeInitializeConfigs.cmake",
@@ -24,11 +76,27 @@
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CMakeCommonCompilerMacros.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU.cmake",
-		"C:/Project/build/CMakeFiles/3.30.5/CMakeRCCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineRCCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCCompiler.cmake.in",
+		"C:/Projects/Incident_room/build/CMakeFiles/3.30.5/CMakeRCCompiler.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCInformation.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-windres.cmake",
-		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX-ABI.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestRCCompiler.cmake",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCommonLanguageInclude.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCXXCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCompilerCommon.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerABI.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CMakeDetermineLinkerId.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitIncludeInfo.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseImplicitLinkInfo.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeParseLibraryArchitecture.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestCompilerCommon.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerSupport.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/FeatureTesting.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in",
+		"C:/Projects/Incident_room/build/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
+		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX-ABI.cmake",
 		"C:/Qt/6.12.1/mingw_64/lib/cmake/Qt6/Qt6ConfigVersion.cmake",
 		"C:/Qt/6.12.1/mingw_64/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake",
 		"C:/Qt/6.12.1/mingw_64/lib/cmake/Qt6/Qt6Config.cmake",
@@ -340,91 +408,97 @@
 		"C:/Qt/6.12.1/mingw_64/lib/cmake/Qt6Test/Qt6TestTargets-relwithdebinfo.cmake",
 		"C:/Qt/6.12.1/mingw_64/lib/cmake/Qt6Test/Qt6TestAdditionalTargetInfo.cmake",
 		"C:/Qt/6.12.1/mingw_64/lib/cmake/Qt6Test/QtTestProperties.cmake",
-		"C:/Qt/6.12.1/mingw_64/lib/cmake/Qt6Test/Qt6TestVersionlessAliasTargets.cmake"
+		"C:/Qt/6.12.1/mingw_64/lib/cmake/Qt6Test/Qt6TestVersionlessAliasTargets.cmake",
+		"C:/Projects/Incident_room/src/resources/resources.qrc"
 	],
-	"CMAKE_SOURCE_DIR" : "C:/Project",
+	"CMAKE_SOURCE_DIR" : "C:/Projects/Incident_room",
 	"CROSS_CONFIG" : false,
-	"DEP_FILE" : "C:/Project/build/incident_ui_autogen/deps",
+	"DEP_FILE" : "C:/Projects/Incident_room/build/incident_ui_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "incident_ui_autogen/timestamp",
 	"HEADERS" : 
 	[
 		[
-			"C:/Project/src/ui/CaseMapScreen.h",
+			"C:/Projects/Incident_room/src/ui/CaseMapScreen.h",
 			"MU",
 			"YPKJ5OE7LN/moc_CaseMapScreen.cpp",
 			null
 		],
 		[
-			"C:/Project/src/ui/ChallengeEditorScreen.h",
+			"C:/Projects/Incident_room/src/ui/ChallengeEditorScreen.h",
 			"MU",
 			"YPKJ5OE7LN/moc_ChallengeEditorScreen.cpp",
 			null
 		],
 		[
-			"C:/Project/src/ui/ChallengeScreen.h",
+			"C:/Projects/Incident_room/src/ui/ChallengeScreen.h",
 			"MU",
 			"YPKJ5OE7LN/moc_ChallengeScreen.cpp",
 			null
 		],
 		[
-			"C:/Project/src/ui/DecoderWidget.h",
+			"C:/Projects/Incident_room/src/ui/DecoderWidget.h",
 			"MU",
 			"YPKJ5OE7LN/moc_DecoderWidget.cpp",
 			null
 		],
 		[
-			"C:/Project/src/ui/HexViewerWidget.h",
+			"C:/Projects/Incident_room/src/ui/HexViewerWidget.h",
 			"MU",
 			"YPKJ5OE7LN/moc_HexViewerWidget.cpp",
 			null
 		],
 		[
-			"C:/Project/src/ui/LogViewer.h",
+			"C:/Projects/Incident_room/src/ui/LogViewer.h",
 			"MU",
 			"YPKJ5OE7LN/moc_LogViewer.cpp",
 			null
 		],
 		[
-			"C:/Project/src/ui/MainWindow.h",
+			"C:/Projects/Incident_room/src/ui/MainWindow.h",
 			"MU",
 			"YPKJ5OE7LN/moc_MainWindow.cpp",
 			null
 		],
 		[
-			"C:/Project/src/ui/ScoreboardScreen.h",
+			"C:/Projects/Incident_room/src/ui/ScoreboardScreen.h",
 			"MU",
 			"YPKJ5OE7LN/moc_ScoreboardScreen.cpp",
 			null
 		],
 		[
-			"C:/Project/src/ui/StartScreen.h",
+			"C:/Projects/Incident_room/src/ui/StartScreen.h",
 			"MU",
 			"YPKJ5OE7LN/moc_StartScreen.cpp",
 			null
 		],
 		[
-			"C:/Project/src/ui/StegoExtractorWidget.h",
+			"C:/Projects/Incident_room/src/ui/StegoExtractorWidget.h",
 			"MU",
 			"YPKJ5OE7LN/moc_StegoExtractorWidget.cpp",
 			null
 		],
-		[ "C:/Project/src/ui/Tool.h", "MU", "YPKJ5OE7LN/moc_Tool.cpp", null ],
 		[
-			"C:/Project/src/ui/ToolboxPanel.h",
+			"C:/Projects/Incident_room/src/ui/Tool.h",
+			"MU",
+			"YPKJ5OE7LN/moc_Tool.cpp",
+			null
+		],
+		[
+			"C:/Projects/Incident_room/src/ui/ToolboxPanel.h",
 			"MU",
 			"YPKJ5OE7LN/moc_ToolboxPanel.cpp",
 			null
 		],
 		[
-			"C:/Project/src/ui/WordlistTesterWidget.h",
+			"C:/Projects/Incident_room/src/ui/WordlistTesterWidget.h",
 			"MU",
 			"YPKJ5OE7LN/moc_WordlistTesterWidget.cpp",
 			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "C:/Project/build/incident_ui_autogen/include",
-	"MOC_COMPILATION_FILE" : "C:/Project/build/incident_ui_autogen/mocs_compilation.cpp",
+	"INCLUDE_DIR" : "C:/Projects/Incident_room/build/incident_ui_autogen/include",
+	"MOC_COMPILATION_FILE" : "C:/Projects/Incident_room/build/incident_ui_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : 
 	[
 		"MINGW_HAS_SECURE_API=1",
@@ -450,7 +524,7 @@
 	],
 	"MOC_INCLUDES" : 
 	[
-		"C:/Project/src",
+		"C:/Projects/Incident_room/src",
 		"C:/Qt/6.12.1/mingw_64/include/QtCore",
 		"C:/Qt/6.12.1/mingw_64/include",
 		"C:/Qt/6.12.1/mingw_64/mkspecs/win32-g++",
@@ -485,36 +559,54 @@
 		"-c",
 		"C:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "C:/Project/build/incident_ui_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "C:/Projects/Incident_room/build/incident_ui_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
-	"MOC_SKIP" : [ "C:/Project/build/incident_core_autogen/mocs_compilation.cpp" ],
+	"MOC_SKIP" : 
+	[
+		"C:/Projects/Incident_room/build/incident_core_autogen/mocs_compilation.cpp"
+	],
 	"MULTI_CONFIG" : false,
-	"PARALLEL" : 4,
-	"PARSE_CACHE_FILE" : "C:/Project/build/CMakeFiles/incident_ui_autogen.dir/ParseCache.txt",
+	"PARALLEL" : 12,
+	"PARSE_CACHE_FILE" : "C:/Projects/Incident_room/build/CMakeFiles/incident_ui_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "C:/Qt/6.12.1/mingw_64/bin/moc.exe",
 	"QT_UIC_EXECUTABLE" : "C:/Qt/6.12.1/mingw_64/bin/uic.exe",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 12,
-	"SETTINGS_FILE" : "C:/Project/build/CMakeFiles/incident_ui_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE" : "C:/Projects/Incident_room/build/CMakeFiles/incident_ui_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
-		[ "C:/Project/src/ui/CaseMapScreen.cpp", "MU", null ],
-		[ "C:/Project/src/ui/ChallengeEditorScreen.cpp", "MU", null ],
-		[ "C:/Project/src/ui/ChallengeScreen.cpp", "MU", null ],
-		[ "C:/Project/src/ui/DecoderWidget.cpp", "MU", null ],
-		[ "C:/Project/src/ui/HexViewerWidget.cpp", "MU", null ],
-		[ "C:/Project/src/ui/LogViewer.cpp", "MU", null ],
-		[ "C:/Project/src/ui/MainWindow.cpp", "MU", null ],
-		[ "C:/Project/src/ui/ScoreboardScreen.cpp", "MU", null ],
-		[ "C:/Project/src/ui/StartScreen.cpp", "MU", null ],
-		[ "C:/Project/src/ui/StegoExtractorWidget.cpp", "MU", null ],
-		[ "C:/Project/src/ui/Tool.cpp", "MU", null ],
-		[ "C:/Project/src/ui/ToolboxPanel.cpp", "MU", null ],
-		[ "C:/Project/src/ui/WordlistTesterWidget.cpp", "MU", null ]
+		[ "C:/Projects/Incident_room/src/ui/CaseMapScreen.cpp", "MU", null ],
+		[
+			"C:/Projects/Incident_room/src/ui/ChallengeEditorScreen.cpp",
+			"MU",
+			null
+		],
+		[ "C:/Projects/Incident_room/src/ui/ChallengeScreen.cpp", "MU", null ],
+		[ "C:/Projects/Incident_room/src/ui/DecoderWidget.cpp", "MU", null ],
+		[ "C:/Projects/Incident_room/src/ui/HexViewerWidget.cpp", "MU", null ],
+		[ "C:/Projects/Incident_room/src/ui/LogViewer.cpp", "MU", null ],
+		[ "C:/Projects/Incident_room/src/ui/MainWindow.cpp", "MU", null ],
+		[ "C:/Projects/Incident_room/src/ui/ScoreboardScreen.cpp", "MU", null ],
+		[ "C:/Projects/Incident_room/src/ui/StartScreen.cpp", "MU", null ],
+		[
+			"C:/Projects/Incident_room/src/ui/StegoExtractorWidget.cpp",
+			"MU",
+			null
+		],
+		[ "C:/Projects/Incident_room/src/ui/Tool.cpp", "MU", null ],
+		[ "C:/Projects/Incident_room/src/ui/ToolboxPanel.cpp", "MU", null ],
+		[
+			"C:/Projects/Incident_room/src/ui/WordlistTesterWidget.cpp",
+			"MU",
+			null
+		]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],
-	"UIC_SKIP" : [ "C:/Project/build/incident_core_autogen/mocs_compilation.cpp" ],
+	"UIC_SKIP" : 
+	[
+		"C:/Projects/Incident_room/build/incident_core_autogen/mocs_compilation.cpp"
+	],
 	"UIC_UI_FILES" : [],
 	"USE_BETTER_GRAPH" : true,
 	"VERBOSITY" : 0

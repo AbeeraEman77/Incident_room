@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1140" height="640" viewBox="0 0 1140 640" role="img" aria-label="Incident Room Project Structure and Build Architecture">
+  <defs>
+    <style>
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #F8FAFC; }
+      .subtitle { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 400; fill: #94A3B8; }
+      .sec-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #38BDF8; }
+      .box-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #F1F5F9; }
+      .box-sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 400; fill: #CBD5E1; }
+      .mono { font-family: Consolas, "Courier New", monospace; font-size: 11px; font-weight: 600; fill: #E2E8F0; }
+      .mono-muted { font-family: Consolas, "Courier New", monospace; font-size: 10.5px; font-weight: 400; fill: #94A3B8; }
+      .edge-lbl { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #93C5FD; }
+      .badge-pk { font-family: Consolas, monospace; font-size: 10px; font-weight: 700; fill: #FBBF24; }
+      .badge-fk { font-family: Consolas, monospace; font-size: 10px; font-weight: 700; fill: #38BDF8; }
+      .badge-uk { font-family: Consolas, monospace; font-size: 10px; font-weight: 700; fill: #34D399; }
+    </style>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="1140" height="640" rx="12" fill="#0B0E14" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="28" y="34" class="title">Incident_room/ - Project Structure &amp; Build Architecture</text>
+  <text x="28" y="54" class="subtitle">Root: CMakeLists.txt | IncidentRoom.exe | README.md  --  Core logic separated from Qt 6 Widgets UI, tools, challenges, tests, and docs</text>
+  <rect x="24" y="68" width="1092" height="36" rx="8" fill="#111622" stroke="#475569" stroke-width="1.3"/>
+  <text x="42" y="91" class="mono">Incident_room/   CMakeLists.txt  |  IncidentRoom.exe (standalone)  |  README.md  |  src/  |  tools/  |  challenges/  |  tests/  |  docs/</text>
+  <rect x="24" y="118" width="360" height="328" rx="10" fill="#111622" stroke="#3B82F6" stroke-width="1.6"/>
+  <text x="42" y="142" class="sec-title">src/core/  -&gt;  libincident_core.a</text>
+  <text x="42" y="160" class="box-sub">Qt Core, Gui, Sql, Concurrent (NO Widgets)</text>
+  <text x="42" y="186.0" class="mono">AppInfo.*           (name, org, version)</text>
+  <text x="42" y="204.5" class="mono">Challenge.*         (challenge data model)</text>
+  <text x="42" y="223.0" class="mono">ChallengeLoader.*   (JSON &amp; path validator)</text>
+  <text x="42" y="241.5" class="mono">ChallengeCreator.*  (editor backend + hash)</text>
+  <text x="42" y="260.0" class="mono">DatabaseManager.*   (SQLite persistence)</text>
+  <text x="42" y="278.5" class="mono">Decoder.*           (Base64, Caesar, XOR)</text>
+  <text x="42" y="297.0" class="mono">FlagChecker.*       (trim + SHA-256 check)</text>
+  <text x="42" y="315.5" class="mono">GameManager.*       (unlocking, hints, timer)</text>
+  <text x="42" y="334.0" class="mono">HexInspector.*      (5 MB safe hex dumper)</text>
+  <text x="42" y="352.5" class="mono">LogAnalyzer.*       (log filter &amp; IP stats)</text>
+  <text x="42" y="371.0" class="mono">ScoreManager.*      (points &amp; hint penalty)</text>
+  <text x="42" y="389.5" class="mono">StegoExtractor.*    (PNG RGB LSB embed/read)</text>
+  <text x="42" y="408.0" class="mono">WordlistTester.*    (threaded SHA-256 crack)</text>
+  <rect x="412" y="118" width="376" height="328" rx="10" fill="#111622" stroke="#38BDF8" stroke-width="1.6"/>
+  <text x="430" y="142" class="sec-title">src/ui/  -&gt;  libincident_ui.a</text>
+  <text x="430" y="160" class="box-sub">Links incident_core + Qt6::Widgets</text>
+  <text x="430" y="186.0" class="mono">MainWindow.*             (router &amp; theme)</text>
+  <text x="430" y="204.5" class="mono">StartScreen.*            (profile select)</text>
+  <text x="430" y="223.0" class="mono">CaseMapScreen.*          (chapter cards)</text>
+  <text x="430" y="241.5" class="mono">ChallengeScreen.*        (briefing &amp; flag)</text>
+  <text x="430" y="260.0" class="mono">ChallengeEditorScreen.*  (live creator UI)</text>
+  <text x="430" y="278.5" class="mono">ScoreboardScreen.*       (ranked scores)</text>
+  <text x="430" y="297.0" class="mono">ToolboxPanel.*           (auto-route dock)</text>
+  <text x="430" y="315.5" class="mono">Tool.*                   (abstract base)</text>
+  <text x="430" y="334.0" class="mono">LogViewer.*              (log analysis UI)</text>
+  <text x="430" y="352.5" class="mono">DecoderWidget.*          (cipher chainer)</text>
+  <text x="430" y="371.0" class="mono">StegoExtractorWidget.*   (PNG LSB UI)</text>
+  <text x="430" y="389.5" class="mono">HexViewerWidget.*        (hex/ASCII UI)</text>
+  <text x="430" y="408.0" class="mono">WordlistTesterWidget.*   (async cracker)</text>
+  <rect x="816" y="118" width="300" height="74" rx="8" fill="#161E2E" stroke="#34D399" stroke-width="1.5"/>
+  <text x="966" y="140" text-anchor="middle" class="box-title">src/main.cpp + src/resources/</text>
+  <text x="966" y="158" text-anchor="middle" class="box-sub">incident_room.png / .ico / .rc</text>
+  <text x="966" y="174" text-anchor="middle" class="box-sub">resources.qrc -&gt; incident_room.exe</text>
+  <rect x="816" y="204" width="300" height="74" rx="8" fill="#161E2E" stroke="#64748B" stroke-width="1.5"/>
+  <text x="966" y="226" text-anchor="middle" class="box-title">challenges/ (7 built-in cases)</text>
+  <text x="966" y="244" text-anchor="middle" class="box-sub">ch1-recon .. ch5-report (story)</text>
+  <text x="966" y="260" text-anchor="middle" class="box-sub">practice-1, practice-2 (practice)</text>
+  <rect x="816" y="290" width="300" height="72" rx="8" fill="#161E2E" stroke="#818CF8" stroke-width="1.5"/>
+  <text x="966" y="312" text-anchor="middle" class="box-title">tests/ (13 Qt Test Executables)</text>
+  <text x="966" y="330" text-anchor="middle" class="box-sub">test_smoke .. test_end_to_end</text>
+  <text x="966" y="346" text-anchor="middle" class="box-sub">CTest with QT_QPA_PLATFORM=offscreen</text>
+  <rect x="816" y="374" width="300" height="72" rx="8" fill="#161E2E" stroke="#64748B" stroke-width="1.5"/>
+  <text x="966" y="396" text-anchor="middle" class="box-title">docs/ (Documentation &amp; Diagrams)</text>
+  <text x="966" y="414" text-anchor="middle" class="box-sub">Proposal, Master Prompt, test_report.md</text>
+  <text x="966" y="430" text-anchor="middle" class="box-sub">user_guide.md, solution_guide.md, diagrams/</text>
+  <rect x="24" y="466" width="1092" height="150" rx="10" fill="#111622" stroke="#F59E0B" stroke-width="1.6"/>
+  <text x="42" y="490" class="sec-title">TOOLS &amp; SINGLE-EXECUTABLE BUILD PIPELINE</text>
+  <rect x="44" y="508" width="252" height="88" rx="8" fill="#161E2E" stroke="#64748B" stroke-width="1.5"/>
+  <text x="170" y="530" text-anchor="middle" class="box-title">tools/asset_generator/</text>
+  <text x="170" y="548" text-anchor="middle" class="box-sub">main.cpp -&gt; asset_generator.exe</text>
+  <text x="170" y="564" text-anchor="middle" class="box-sub">Generates deterministic logs,</text>
+  <text x="170" y="580" text-anchor="middle" class="box-sub">PNG stego, wordlists &amp; hashes</text>
+  <rect x="332" y="508" width="244" height="88" rx="8" fill="#161E2E" stroke="#3B82F6" stroke-width="1.5"/>
+  <text x="454" y="530" text-anchor="middle" class="box-title">CMake + Ninja Build</text>
+  <text x="454" y="548" text-anchor="middle" class="box-sub">build/incident_room.exe (WIN32)</text>
+  <text x="454" y="564" text-anchor="middle" class="box-sub">Copies build/challenges/ &amp;</text>
+  <text x="454" y="580" text-anchor="middle" class="box-sub">builds 13 test_*.exe targets</text>
+  <rect x="612" y="508" width="238" height="88" rx="8" fill="#161E2E" stroke="#F59E0B" stroke-width="1.5"/>
+  <text x="731" y="530" text-anchor="middle" class="box-title">tools/single_exe/</text>
+  <text x="731" y="548" text-anchor="middle" class="box-sub">windeployqt + pack.py</text>
+  <text x="731" y="564" text-anchor="middle" class="box-sub">launcher.cpp + launcher.rc</text>
+  <text x="731" y="580" text-anchor="middle" class="box-sub">build_single_exe.ps1</text>
+  <rect x="886" y="508" width="210" height="88" rx="8" fill="#161E2E" stroke="#34D399" stroke-width="1.5"/>
+  <text x="991" y="530" text-anchor="middle" class="box-title">IncidentRoom.exe</text>
+  <text x="991" y="548" text-anchor="middle" class="box-sub">Single standalone Win32 .exe</text>
+  <text x="991" y="564" text-anchor="middle" class="box-sub">Embedded icon + payload.bin</text>
+  <text x="991" y="580" text-anchor="middle" class="box-sub">Zero external DLLs needed</text>
+  <line x1="384" y1="282" x2="408" y2="282" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <line x1="788" y1="155" x2="812" y2="155" stroke="#34D399" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <line x1="576" y1="552" x2="608" y2="552" stroke="#FBBF24" stroke-width="2" marker-end="url(#arrow-amber)"/>
+  <line x1="850" y1="552" x2="882" y2="552" stroke="#34D399" stroke-width="2" marker-end="url(#arrow-green)"/>
+</svg>

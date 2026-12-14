@@ -1,16 +1,16 @@
-C:/Project/build/test_stego_hex_autogen/include/test_stego_hex.moc: C:/Project/tests/test_stego_hex.cpp \
-  C:/Project/build/test_stego_hex_autogen/moc_predefs.h \
-  C:/Project/src/core/Challenge.h \
-  C:/Project/src/core/ChallengeLoader.h \
-  C:/Project/src/core/DatabaseManager.h \
-  C:/Project/src/core/GameManager.h \
-  C:/Project/src/core/HexInspector.h \
-  C:/Project/src/core/ScoreManager.h \
-  C:/Project/src/core/StegoExtractor.h \
-  C:/Project/src/ui/HexViewerWidget.h \
-  C:/Project/src/ui/StegoExtractorWidget.h \
-  C:/Project/src/ui/Tool.h \
-  C:/Project/src/ui/ToolboxPanel.h \
+C:/Projects/Incident_room/build/test_stego_hex_autogen/include/test_stego_hex.moc: C:/Projects/Incident_room/tests/test_stego_hex.cpp \
+  C:/Projects/Incident_room/build/test_stego_hex_autogen/moc_predefs.h \
+  C:/Projects/Incident_room/src/core/Challenge.h \
+  C:/Projects/Incident_room/src/core/ChallengeLoader.h \
+  C:/Projects/Incident_room/src/core/DatabaseManager.h \
+  C:/Projects/Incident_room/src/core/GameManager.h \
+  C:/Projects/Incident_room/src/core/HexInspector.h \
+  C:/Projects/Incident_room/src/core/ScoreManager.h \
+  C:/Projects/Incident_room/src/core/StegoExtractor.h \
+  C:/Projects/Incident_room/src/ui/HexViewerWidget.h \
+  C:/Projects/Incident_room/src/ui/StegoExtractorWidget.h \
+  C:/Projects/Incident_room/src/ui/Tool.h \
+  C:/Projects/Incident_room/src/ui/ToolboxPanel.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QAbstractItemModel \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QByteArray \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QDeadlineTimer \

@@ -1,6 +1,6 @@
-C:/Project/build/incident_ui_autogen/YPKJ5OE7LN/moc_StartScreen.cpp: C:/Project/src/ui/StartScreen.h \
-  C:/Project/build/incident_ui_autogen/moc_predefs.h \
-  C:/Project/src/core/DatabaseManager.h \
+C:/Projects/Incident_room/build/incident_ui_autogen/YPKJ5OE7LN/moc_StartScreen.cpp: C:/Projects/Incident_room/src/ui/StartScreen.h \
+  C:/Projects/Incident_room/build/incident_ui_autogen/moc_predefs.h \
+  C:/Projects/Incident_room/src/core/DatabaseManager.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QList \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QString \
   C:/Qt/6.12.1/mingw_64/include/QtCore/q17memory.h \

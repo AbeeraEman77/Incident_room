@@ -1,0 +1,5 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file>incident_room.png</file>
+    </qresource>
+</RCC>

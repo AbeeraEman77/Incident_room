@@ -1,11 +1,11 @@
-C:/Project/build/test_log_analyzer_autogen/include/test_log_analyzer.moc: C:/Project/tests/test_log_analyzer.cpp \
-  C:/Project/build/test_log_analyzer_autogen/moc_predefs.h \
-  C:/Project/src/core/Challenge.h \
-  C:/Project/src/core/ChallengeLoader.h \
-  C:/Project/src/core/DatabaseManager.h \
-  C:/Project/src/core/GameManager.h \
-  C:/Project/src/core/LogAnalyzer.h \
-  C:/Project/src/core/ScoreManager.h \
+C:/Projects/Incident_room/build/test_log_analyzer_autogen/include/test_log_analyzer.moc: C:/Projects/Incident_room/tests/test_log_analyzer.cpp \
+  C:/Projects/Incident_room/build/test_log_analyzer_autogen/moc_predefs.h \
+  C:/Projects/Incident_room/src/core/Challenge.h \
+  C:/Projects/Incident_room/src/core/ChallengeLoader.h \
+  C:/Projects/Incident_room/src/core/DatabaseManager.h \
+  C:/Projects/Incident_room/src/core/GameManager.h \
+  C:/Projects/Incident_room/src/core/LogAnalyzer.h \
+  C:/Projects/Incident_room/src/core/ScoreManager.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QAbstractItemModel \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QDeadlineTimer \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QDir \

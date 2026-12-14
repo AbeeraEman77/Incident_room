@@ -1,0 +1,22 @@
+{
+	"BUILD_DIR" : "C:/Projects/Incident_room/build/incident_room_autogen",
+	"CMAKE_BINARY_DIR" : "C:/Projects/Incident_room/build",
+	"CMAKE_CURRENT_BINARY_DIR" : "C:/Projects/Incident_room/build",
+	"CMAKE_CURRENT_SOURCE_DIR" : "C:/Projects/Incident_room",
+	"CMAKE_SOURCE_DIR" : "C:/Projects/Incident_room",
+	"CROSS_CONFIG" : false,
+	"GENERATOR" : "Ninja",
+	"INCLUDE_DIR" : "C:/Projects/Incident_room/build/incident_room_autogen/include",
+	"INPUTS" : [ "C:/Projects/Incident_room/src/resources/incident_room.png" ],
+	"LOCK_FILE" : "C:/Projects/Incident_room/build/CMakeFiles/incident_room_autogen.dir/AutoRcc_resources_F4FAE6NH3Q_Lock.lock",
+	"MULTI_CONFIG" : false,
+	"OPTIONS" : [ "--no-zstd", "-name", "resources" ],
+	"OUTPUT_CHECKSUM" : "F4FAE6NH3Q",
+	"OUTPUT_NAME" : "qrc_resources.cpp",
+	"RCC_EXECUTABLE" : "C:/Qt/6.12.1/mingw_64/bin/rcc.exe",
+	"RCC_LIST_OPTIONS" : [ "--list" ],
+	"SETTINGS_FILE" : "C:/Projects/Incident_room/build/CMakeFiles/incident_room_autogen.dir/AutoRcc_resources_F4FAE6NH3Q_Used.txt",
+	"SOURCE" : "C:/Projects/Incident_room/src/resources/resources.qrc",
+	"USE_BETTER_GRAPH" : true,
+	"VERBOSITY" : 0
+}

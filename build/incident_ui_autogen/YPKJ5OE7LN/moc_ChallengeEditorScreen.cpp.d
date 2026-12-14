@@ -1,7 +1,7 @@
-C:/Project/build/incident_ui_autogen/YPKJ5OE7LN/moc_ChallengeEditorScreen.cpp: C:/Project/src/ui/ChallengeEditorScreen.h \
-  C:/Project/build/incident_ui_autogen/moc_predefs.h \
-  C:/Project/src/core/Challenge.h \
-  C:/Project/src/core/ChallengeCreator.h \
+C:/Projects/Incident_room/build/incident_ui_autogen/YPKJ5OE7LN/moc_ChallengeEditorScreen.cpp: C:/Projects/Incident_room/src/ui/ChallengeEditorScreen.h \
+  C:/Projects/Incident_room/build/incident_ui_autogen/moc_predefs.h \
+  C:/Projects/Incident_room/src/core/Challenge.h \
+  C:/Projects/Incident_room/src/core/ChallengeCreator.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QJsonObject \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QSet \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QString \

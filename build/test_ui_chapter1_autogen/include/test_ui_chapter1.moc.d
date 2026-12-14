@@ -1,18 +1,18 @@
-C:/Project/build/test_ui_chapter1_autogen/include/test_ui_chapter1.moc: C:/Project/tests/test_ui_chapter1.cpp \
-  C:/Project/build/test_ui_chapter1_autogen/moc_predefs.h \
-  C:/Project/src/core/Challenge.h \
-  C:/Project/src/core/DatabaseManager.h \
-  C:/Project/src/core/FlagChecker.h \
-  C:/Project/src/core/GameManager.h \
-  C:/Project/src/core/LogAnalyzer.h \
-  C:/Project/src/core/ScoreManager.h \
-  C:/Project/src/ui/CaseMapScreen.h \
-  C:/Project/src/ui/ChallengeScreen.h \
-  C:/Project/src/ui/LogViewer.h \
-  C:/Project/src/ui/MainWindow.h \
-  C:/Project/src/ui/StartScreen.h \
-  C:/Project/src/ui/Tool.h \
-  C:/Project/src/ui/ToolboxPanel.h \
+C:/Projects/Incident_room/build/test_ui_chapter1_autogen/include/test_ui_chapter1.moc: C:/Projects/Incident_room/tests/test_ui_chapter1.cpp \
+  C:/Projects/Incident_room/build/test_ui_chapter1_autogen/moc_predefs.h \
+  C:/Projects/Incident_room/src/core/Challenge.h \
+  C:/Projects/Incident_room/src/core/DatabaseManager.h \
+  C:/Projects/Incident_room/src/core/FlagChecker.h \
+  C:/Projects/Incident_room/src/core/GameManager.h \
+  C:/Projects/Incident_room/src/core/LogAnalyzer.h \
+  C:/Projects/Incident_room/src/core/ScoreManager.h \
+  C:/Projects/Incident_room/src/ui/CaseMapScreen.h \
+  C:/Projects/Incident_room/src/ui/ChallengeScreen.h \
+  C:/Projects/Incident_room/src/ui/LogViewer.h \
+  C:/Projects/Incident_room/src/ui/MainWindow.h \
+  C:/Projects/Incident_room/src/ui/StartScreen.h \
+  C:/Projects/Incident_room/src/ui/Tool.h \
+  C:/Projects/Incident_room/src/ui/ToolboxPanel.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QAbstractItemModel \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QByteArray \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QDeadlineTimer \

@@ -1,0 +1,20 @@
+{
+    "explanation": "Base64 is an encoding scheme, not encryption—anyone can decode Base64 strings without a secret key.",
+    "files": [
+        "encoded.txt"
+    ],
+    "flagFormat": "FLAG{...}",
+    "flagHash": "1f5b9bf188719875147c865942748bd17a1df2f36900621c40f284f588b9674d",
+    "hints": [
+        "Open encoded.txt in the Decoder tool.",
+        "Select 'Base64 Decode' and click 'Apply Step'."
+    ],
+    "id": "practice-1",
+    "order": 1,
+    "points": 50,
+    "question": "Decode the Base64 string in encoded.txt to recover the flag.",
+    "schemaVersion": 1,
+    "story": "Before diving deeper into the breach, warm up on a short encoded string found in an automated alert email.",
+    "title": "Practice 1: Base64 Warm-Up",
+    "type": "practice"
+}

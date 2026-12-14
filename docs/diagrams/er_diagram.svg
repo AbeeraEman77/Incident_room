@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="480" viewBox="0 0 980 480" role="img" aria-label="Incident Room SQLite Entity-Relationship Diagram">
+  <defs>
+    <style>
+      .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 18px; font-weight: 700; fill: #F8FAFC; }
+      .subtitle { font-family: "Segoe UI", Arial, sans-serif; font-size: 12px; font-weight: 400; fill: #94A3B8; }
+      .sec-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #38BDF8; }
+      .box-title { font-family: "Segoe UI", Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #F1F5F9; }
+      .box-sub { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 400; fill: #CBD5E1; }
+      .mono { font-family: Consolas, "Courier New", monospace; font-size: 11px; font-weight: 600; fill: #E2E8F0; }
+      .mono-muted { font-family: Consolas, "Courier New", monospace; font-size: 10.5px; font-weight: 400; fill: #94A3B8; }
+      .edge-lbl { font-family: "Segoe UI", Arial, sans-serif; font-size: 11px; font-weight: 600; fill: #93C5FD; }
+      .badge-pk { font-family: Consolas, monospace; font-size: 10px; font-weight: 700; fill: #FBBF24; }
+      .badge-fk { font-family: Consolas, monospace; font-size: 10px; font-weight: 700; fill: #38BDF8; }
+      .badge-uk { font-family: Consolas, monospace; font-size: 10px; font-weight: 700; fill: #34D399; }
+    </style>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#34D399"/>
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#FBBF24"/>
+    </marker>
+  </defs>
+  <rect width="980" height="480" rx="12" fill="#0B0E14" stroke="#1E293B" stroke-width="1.5"/>
+
+  <text x="28" y="34" class="title">SQLite Persistence Schema (incident_room.db)</text>
+  <text x="28" y="54" class="subtitle">Stored in QStandardPaths::AppDataLocation (%LOCALAPPDATA%\IncidentRoomProject\Incident Room\incident_room.db)</text>
+  <rect x="310" y="80" width="360" height="126" rx="8" fill="#111622" stroke="#38BDF8" stroke-width="1.8"/>
+  <rect x="310" y="80" width="360" height="36" rx="8" fill="#1E293B"/>
+  <rect x="310" y="108" width="360" height="8" fill="#1E293B"/>
+  <text x="490" y="103" text-anchor="middle" class="box-title">players</text>
+  <text x="324" y="138" class="badge-pk">PK</text>
+  <text x="378" y="138" class="mono">id</text>
+  <text x="656" y="138" text-anchor="end" class="mono-muted">INTEGER AUTOINCREMENT</text>
+  <text x="324" y="164" class="badge-uk">UK</text>
+  <text x="378" y="164" class="mono">name</text>
+  <text x="656" y="164" text-anchor="end" class="mono-muted">TEXT NOT NULL UNIQUE</text>
+  <text x="378" y="190" class="mono">created_at</text>
+  <text x="656" y="190" text-anchor="end" class="mono-muted">INTEGER (epoch ms)</text>
+  <rect x="40" y="266" width="420" height="204" rx="8" fill="#111622" stroke="#3B82F6" stroke-width="1.8"/>
+  <rect x="40" y="266" width="420" height="36" rx="8" fill="#1E293B"/>
+  <rect x="40" y="294" width="420" height="8" fill="#1E293B"/>
+  <text x="250" y="289" text-anchor="middle" class="box-title">progress</text>
+  <text x="54" y="324" class="badge-pk">PK,FK</text>
+  <text x="108" y="324" class="mono">player_id</text>
+  <text x="446" y="324" text-anchor="end" class="mono-muted">INTEGER (CASCADE)</text>
+  <text x="54" y="350" class="badge-pk">PK</text>
+  <text x="108" y="350" class="mono">challenge_id</text>
+  <text x="446" y="350" text-anchor="end" class="mono-muted">TEXT NOT NULL</text>
+  <text x="108" y="376" class="mono">status</text>
+  <text x="446" y="376" text-anchor="end" class="mono-muted">TEXT (&#x27;unlocked&#x27;|&#x27;solved&#x27;)</text>
+  <text x="108" y="402" class="mono">hints_used</text>
+  <text x="446" y="402" text-anchor="end" class="mono-muted">INTEGER DEFAULT 0</text>
+  <text x="108" y="428" class="mono">attempts</text>
+  <text x="446" y="428" text-anchor="end" class="mono-muted">INTEGER DEFAULT 0</text>
+  <text x="108" y="454" class="mono">started_at</text>
+  <text x="446" y="454" text-anchor="end" class="mono-muted">INTEGER DEFAULT 0</text>
+  <rect x="520" y="266" width="420" height="152" rx="8" fill="#111622" stroke="#34D399" stroke-width="1.8"/>
+  <rect x="520" y="266" width="420" height="36" rx="8" fill="#1E293B"/>
+  <rect x="520" y="294" width="420" height="8" fill="#1E293B"/>
+  <text x="730" y="289" text-anchor="middle" class="box-title">solves</text>
+  <text x="534" y="324" class="badge-pk">PK,FK</text>
+  <text x="588" y="324" class="mono">player_id</text>
+  <text x="926" y="324" text-anchor="end" class="mono-muted">INTEGER (CASCADE)</text>
+  <text x="534" y="350" class="badge-pk">PK</text>
+  <text x="588" y="350" class="mono">challenge_id</text>
+  <text x="926" y="350" text-anchor="end" class="mono-muted">TEXT NOT NULL</text>
+  <text x="588" y="376" class="mono">points</text>
+  <text x="926" y="376" text-anchor="end" class="mono-muted">INTEGER NOT NULL</text>
+  <text x="588" y="402" class="mono">solved_at</text>
+  <text x="926" y="402" text-anchor="end" class="mono-muted">INTEGER (epoch ms)</text>
+  <path d="M 420 206 L 420 228 L 250 228 L 250 260" fill="none" stroke="#38BDF8" stroke-width="2" marker-end="url(#arrow-blue)"/>
+  <text x="295" y="218" text-anchor="middle" class="edge-lbl">1 : N tracks (ON DELETE CASCADE)</text>
+  <path d="M 560 206 L 560 228 L 730 228 L 730 260" fill="none" stroke="#34D399" stroke-width="2" marker-end="url(#arrow-green)"/>
+  <text x="685" y="218" text-anchor="middle" class="edge-lbl">1 : N earns (ON DELETE CASCADE)</text>
+</svg>

@@ -1,7 +1,7 @@
-C:/Project/build/incident_ui_autogen/YPKJ5OE7LN/moc_LogViewer.cpp: C:/Project/src/ui/LogViewer.h \
-  C:/Project/build/incident_ui_autogen/moc_predefs.h \
-  C:/Project/src/core/LogAnalyzer.h \
-  C:/Project/src/ui/Tool.h \
+C:/Projects/Incident_room/build/incident_ui_autogen/YPKJ5OE7LN/moc_LogViewer.cpp: C:/Projects/Incident_room/src/ui/LogViewer.h \
+  C:/Projects/Incident_room/build/incident_ui_autogen/moc_predefs.h \
+  C:/Projects/Incident_room/src/core/LogAnalyzer.h \
+  C:/Projects/Incident_room/src/ui/Tool.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QList \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QMap \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QString \

@@ -1,7 +1,7 @@
-C:/Project/build/test_flag_decoder_autogen/include/test_flag_decoder.moc: C:/Project/tests/test_flag_decoder.cpp \
-  C:/Project/build/test_flag_decoder_autogen/moc_predefs.h \
-  C:/Project/src/core/Decoder.h \
-  C:/Project/src/core/FlagChecker.h \
+C:/Projects/Incident_room/build/test_flag_decoder_autogen/include/test_flag_decoder.moc: C:/Projects/Incident_room/tests/test_flag_decoder.cpp \
+  C:/Projects/Incident_room/build/test_flag_decoder_autogen/moc_predefs.h \
+  C:/Projects/Incident_room/src/core/Decoder.h \
+  C:/Projects/Incident_room/src/core/FlagChecker.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QAbstractItemModel \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QByteArray \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QDeadlineTimer \

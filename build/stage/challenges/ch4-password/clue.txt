@@ -1,0 +1,5 @@
+Investigator Clue — Recovered HR & Chat Fragment
+-------------------------------------------------
+A SHA-256 digest of the attacker's secondary vault password was found in target_hash.txt.
+According to internal chat logs, the suspect's dog is named Bruno and was adopted in 2019.
+Use the Wordlist Tester with wordlist.txt to find the matching password, then submit FLAG{password}.

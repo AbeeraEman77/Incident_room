@@ -1,9 +1,9 @@
-C:/Project/build/incident_ui_autogen/YPKJ5OE7LN/moc_MainWindow.cpp: C:/Project/src/ui/MainWindow.h \
-  C:/Project/build/incident_ui_autogen/moc_predefs.h \
-  C:/Project/src/core/Challenge.h \
-  C:/Project/src/core/DatabaseManager.h \
-  C:/Project/src/core/GameManager.h \
-  C:/Project/src/core/ScoreManager.h \
+C:/Projects/Incident_room/build/incident_ui_autogen/YPKJ5OE7LN/moc_MainWindow.cpp: C:/Projects/Incident_room/src/ui/MainWindow.h \
+  C:/Projects/Incident_room/build/incident_ui_autogen/moc_predefs.h \
+  C:/Projects/Incident_room/src/core/Challenge.h \
+  C:/Projects/Incident_room/src/core/DatabaseManager.h \
+  C:/Projects/Incident_room/src/core/GameManager.h \
+  C:/Projects/Incident_room/src/core/ScoreManager.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QList \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QObject \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QString \

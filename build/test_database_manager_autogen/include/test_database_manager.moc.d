@@ -1,6 +1,6 @@
-C:/Project/build/test_database_manager_autogen/include/test_database_manager.moc: C:/Project/tests/test_database_manager.cpp \
-  C:/Project/build/test_database_manager_autogen/moc_predefs.h \
-  C:/Project/src/core/DatabaseManager.h \
+C:/Projects/Incident_room/build/test_database_manager_autogen/include/test_database_manager.moc: C:/Projects/Incident_room/tests/test_database_manager.cpp \
+  C:/Projects/Incident_room/build/test_database_manager_autogen/moc_predefs.h \
+  C:/Projects/Incident_room/src/core/DatabaseManager.h \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QAbstractItemModel \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QDeadlineTimer \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QDir \
