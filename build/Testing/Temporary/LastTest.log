@@ -1,17 +1,17 @@
-Start testing: Dec 14 22:51 Pakistan Standard Time
+Start testing: Dec 15 00:08 Pakistan Standard Time
 ----------------------------------------------------------
 1/13 Testing: smoke_test
 1/13 Test: smoke_test
 Command: "C:/Projects/Incident_room/build/test_smoke.exe"
 Directory: C:/Projects/Incident_room/build
-"smoke_test" start time: Dec 14 22:51 Pakistan Standard Time
+"smoke_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.93 sec
+Test time =   0.26 sec
 ----------------------------------------------------------
 Test Passed.
-"smoke_test" end time: Dec 14 22:51 Pakistan Standard Time
+"smoke_test" end time: Dec 15 00:08 Pakistan Standard Time
 "smoke_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -19,14 +19,14 @@ Test Passed.
 2/13 Test: flag_decoder_test
 Command: "C:/Projects/Incident_room/build/test_flag_decoder.exe"
 Directory: C:/Projects/Incident_room/build
-"flag_decoder_test" start time: Dec 14 22:51 Pakistan Standard Time
+"flag_decoder_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.22 sec
+Test time =   0.07 sec
 ----------------------------------------------------------
 Test Passed.
-"flag_decoder_test" end time: Dec 14 22:51 Pakistan Standard Time
+"flag_decoder_test" end time: Dec 15 00:08 Pakistan Standard Time
 "flag_decoder_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -34,29 +34,29 @@ Test Passed.
 3/13 Test: challenge_loader_test
 Command: "C:/Projects/Incident_room/build/test_challenge_loader.exe"
 Directory: C:/Projects/Incident_room/build
-"challenge_loader_test" start time: Dec 14 22:51 Pakistan Standard Time
+"challenge_loader_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   1.21 sec
+Test time =   0.37 sec
 ----------------------------------------------------------
 Test Passed.
-"challenge_loader_test" end time: Dec 14 22:51 Pakistan Standard Time
-"challenge_loader_test" time elapsed: 00:00:01
+"challenge_loader_test" end time: Dec 15 00:08 Pakistan Standard Time
+"challenge_loader_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 4/13 Testing: database_manager_test
 4/13 Test: database_manager_test
 Command: "C:/Projects/Incident_room/build/test_database_manager.exe"
 Directory: C:/Projects/Incident_room/build
-"database_manager_test" start time: Dec 14 22:51 Pakistan Standard Time
+"database_manager_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.48 sec
+Test time =   0.51 sec
 ----------------------------------------------------------
 Test Passed.
-"database_manager_test" end time: Dec 14 22:51 Pakistan Standard Time
+"database_manager_test" end time: Dec 15 00:08 Pakistan Standard Time
 "database_manager_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -64,14 +64,14 @@ Test Passed.
 5/13 Test: game_score_test
 Command: "C:/Projects/Incident_room/build/test_game_score.exe"
 Directory: C:/Projects/Incident_room/build
-"game_score_test" start time: Dec 14 22:51 Pakistan Standard Time
+"game_score_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.63 sec
+Test time =   0.56 sec
 ----------------------------------------------------------
 Test Passed.
-"game_score_test" end time: Dec 14 22:51 Pakistan Standard Time
+"game_score_test" end time: Dec 15 00:08 Pakistan Standard Time
 "game_score_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -79,14 +79,14 @@ Test Passed.
 6/13 Test: log_analyzer_test
 Command: "C:/Projects/Incident_room/build/test_log_analyzer.exe"
 Directory: C:/Projects/Incident_room/build
-"log_analyzer_test" start time: Dec 14 22:51 Pakistan Standard Time
+"log_analyzer_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.90 sec
+Test time =   0.64 sec
 ----------------------------------------------------------
 Test Passed.
-"log_analyzer_test" end time: Dec 14 22:51 Pakistan Standard Time
+"log_analyzer_test" end time: Dec 15 00:08 Pakistan Standard Time
 "log_analyzer_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -94,14 +94,14 @@ Test Passed.
 7/13 Test: ui_chapter1_test
 Command: "C:/Projects/Incident_room/build/test_ui_chapter1.exe"
 Directory: C:/Projects/Incident_room/build
-"ui_chapter1_test" start time: Dec 14 22:51 Pakistan Standard Time
+"ui_chapter1_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.82 sec
+Test time =   0.89 sec
 ----------------------------------------------------------
 Test Passed.
-"ui_chapter1_test" end time: Dec 14 22:51 Pakistan Standard Time
+"ui_chapter1_test" end time: Dec 15 00:08 Pakistan Standard Time
 "ui_chapter1_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -109,14 +109,14 @@ Test Passed.
 8/13 Test: decoder_ui_test
 Command: "C:/Projects/Incident_room/build/test_decoder_ui.exe"
 Directory: C:/Projects/Incident_room/build
-"decoder_ui_test" start time: Dec 14 22:51 Pakistan Standard Time
+"decoder_ui_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.78 sec
+Test time =   0.47 sec
 ----------------------------------------------------------
 Test Passed.
-"decoder_ui_test" end time: Dec 14 22:51 Pakistan Standard Time
+"decoder_ui_test" end time: Dec 15 00:08 Pakistan Standard Time
 "decoder_ui_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -124,14 +124,14 @@ Test Passed.
 9/13 Test: stego_hex_test
 Command: "C:/Projects/Incident_room/build/test_stego_hex.exe"
 Directory: C:/Projects/Incident_room/build
-"stego_hex_test" start time: Dec 14 22:51 Pakistan Standard Time
+"stego_hex_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   0.84 sec
+Test time =   0.50 sec
 ----------------------------------------------------------
 Test Passed.
-"stego_hex_test" end time: Dec 14 22:51 Pakistan Standard Time
+"stego_hex_test" end time: Dec 15 00:08 Pakistan Standard Time
 "stego_hex_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
@@ -139,60 +139,60 @@ Test Passed.
 10/13 Test: wordlist_tester_test
 Command: "C:/Projects/Incident_room/build/test_wordlist_tester.exe"
 Directory: C:/Projects/Incident_room/build
-"wordlist_tester_test" start time: Dec 14 22:51 Pakistan Standard Time
+"wordlist_tester_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   1.32 sec
+Test time =   0.71 sec
 ----------------------------------------------------------
 Test Passed.
-"wordlist_tester_test" end time: Dec 14 22:51 Pakistan Standard Time
-"wordlist_tester_test" time elapsed: 00:00:01
+"wordlist_tester_test" end time: Dec 15 00:08 Pakistan Standard Time
+"wordlist_tester_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 11/13 Testing: scoreboard_ch5_test
 11/13 Test: scoreboard_ch5_test
 Command: "C:/Projects/Incident_room/build/test_scoreboard_ch5.exe"
 Directory: C:/Projects/Incident_room/build
-"scoreboard_ch5_test" start time: Dec 14 22:51 Pakistan Standard Time
+"scoreboard_ch5_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   1.28 sec
+Test time =   0.73 sec
 ----------------------------------------------------------
 Test Passed.
-"scoreboard_ch5_test" end time: Dec 14 22:51 Pakistan Standard Time
-"scoreboard_ch5_test" time elapsed: 00:00:01
+"scoreboard_ch5_test" end time: Dec 15 00:08 Pakistan Standard Time
+"scoreboard_ch5_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 12/13 Testing: challenge_editor_test
 12/13 Test: challenge_editor_test
 Command: "C:/Projects/Incident_room/build/test_challenge_editor.exe"
 Directory: C:/Projects/Incident_room/build
-"challenge_editor_test" start time: Dec 14 22:51 Pakistan Standard Time
+"challenge_editor_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   1.19 sec
+Test time =   0.54 sec
 ----------------------------------------------------------
 Test Passed.
-"challenge_editor_test" end time: Dec 14 22:51 Pakistan Standard Time
-"challenge_editor_test" time elapsed: 00:00:01
+"challenge_editor_test" end time: Dec 15 00:08 Pakistan Standard Time
+"challenge_editor_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
 13/13 Testing: end_to_end_test
 13/13 Test: end_to_end_test
 Command: "C:/Projects/Incident_room/build/test_end_to_end.exe"
 Directory: C:/Projects/Incident_room/build
-"end_to_end_test" start time: Dec 14 22:51 Pakistan Standard Time
+"end_to_end_test" start time: Dec 15 00:08 Pakistan Standard Time
 Output:
 ----------------------------------------------------------
 <end of output>
-Test time =   1.58 sec
+Test time =   0.95 sec
 ----------------------------------------------------------
 Test Passed.
-"end_to_end_test" end time: Dec 14 22:51 Pakistan Standard Time
-"end_to_end_test" time elapsed: 00:00:01
+"end_to_end_test" end time: Dec 15 00:08 Pakistan Standard Time
+"end_to_end_test" time elapsed: 00:00:00
 ----------------------------------------------------------
 
-End testing: Dec 14 22:51 Pakistan Standard Time
+End testing: Dec 15 00:08 Pakistan Standard Time

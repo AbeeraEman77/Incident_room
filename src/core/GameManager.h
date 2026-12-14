@@ -68,6 +68,8 @@ public:
     const Challenge *findChallenge(const QString &challengeId) const;
 
     DatabaseManager::PlayerResult createAndSelectPlayer(const QString &name, qint64 createdAtMs = 0);
+    DatabaseManager::PlayerResult renamePlayer(qint64 playerId, const QString &newName);
+    bool deletePlayer(qint64 playerId, QString *errorMessage = nullptr);
     DatabaseManager::PlayerResult selectPlayerById(qint64 playerId);
     DatabaseManager::PlayerResult selectPlayerByName(const QString &name);
     QList<DatabaseManager::PlayerRecord> listPlayers(QString *errorMessage = nullptr) const;

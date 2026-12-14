@@ -359,6 +359,10 @@ void MainWindow::init(const QString &dbPath, const QString &challengesOverrideDi
             this, &MainWindow::handleCreatePlayer);
     connect(m_startScreen, &StartScreen::selectPlayerRequested,
             this, &MainWindow::handleSelectPlayer);
+    connect(m_startScreen, &StartScreen::renamePlayerRequested,
+            this, &MainWindow::handleRenamePlayer);
+    connect(m_startScreen, &StartScreen::deletePlayerRequested,
+            this, &MainWindow::handleDeletePlayer);
     connect(m_startScreen, &StartScreen::scoreboardRequested,
             this, &MainWindow::handleOpenScoreboard);
 
@@ -544,6 +548,29 @@ void MainWindow::handleSelectPlayer(qint64 playerId)
     }
     m_caseMapScreen->refresh(*m_gameManager);
     activateScreen(m_caseMapScreen);
+}
+
+void MainWindow::handleRenamePlayer(qint64 playerId, const QString &newName)
+{
+    const DatabaseManager::PlayerResult res = m_gameManager->renamePlayer(playerId, newName);
+    if (!res.ok) {
+        m_startScreen->showError(res.errorMessage);
+        return;
+    }
+    m_startScreen->clearError();
+    refreshStartPlayers();
+    m_startScreen->selectPlayerRowById(playerId);
+}
+
+void MainWindow::handleDeletePlayer(qint64 playerId)
+{
+    QString err;
+    if (!m_gameManager->deletePlayer(playerId, &err)) {
+        m_startScreen->showError(err);
+        return;
+    }
+    m_startScreen->clearError();
+    refreshStartPlayers();
 }
 
 void MainWindow::handleSwitchPlayer()

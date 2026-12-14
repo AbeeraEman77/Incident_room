@@ -1,14 +1,14 @@
-smoke_test 1 0.930245
-flag_decoder_test 1 0.219502
-challenge_loader_test 1 1.20686
-database_manager_test 1 0.475977
-game_score_test 1 0.630894
-log_analyzer_test 1 0.896744
-ui_chapter1_test 1 0.819697
-decoder_ui_test 1 0.778962
-stego_hex_test 1 0.841947
-wordlist_tester_test 1 1.32195
-scoreboard_ch5_test 1 1.27818
-challenge_editor_test 1 1.19435
-end_to_end_test 1 1.57782
+smoke_test 2 0.12877
+flag_decoder_test 2 0.0373005
+challenge_loader_test 2 0.187134
+database_manager_test 2 0.255072
+game_score_test 2 0.281229
+log_analyzer_test 2 0.320765
+ui_chapter1_test 2 0.442771
+decoder_ui_test 2 0.234443
+stego_hex_test 2 0.251941
+wordlist_tester_test 2 0.356604
+scoreboard_ch5_test 2 0.367067
+challenge_editor_test 2 0.270282
+end_to_end_test 2 0.476083
 ---

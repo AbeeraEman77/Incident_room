@@ -180,6 +180,11 @@ QPushButton *CaseMapScreen::editorButton() const
     return m_editorButton;
 }
 
+QPushButton *CaseMapScreen::switchPlayerButton() const
+{
+    return m_switchPlayerButton;
+}
+
 QLabel *CaseMapScreen::playerSummaryLabel() const
 {
     return m_playerSummaryLabel;

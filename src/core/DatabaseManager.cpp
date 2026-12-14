@@ -200,6 +200,74 @@ DatabaseManager::PlayerResult DatabaseManager::createPlayer(const QString &name,
     return {true, {insertedId, trimmed, timestamp}, QString()};
 }
 
+DatabaseManager::PlayerResult DatabaseManager::renamePlayer(qint64 playerId, const QString &newName)
+{
+    QString err;
+    if (!ensureOpen(&err)) {
+        return {false, {}, err};
+    }
+    if (playerId <= 0) {
+        return {false, {}, QStringLiteral("Invalid player id.")};
+    }
+
+    const QString trimmed = newName.trimmed();
+    if (trimmed.isEmpty()) {
+        return {false, {}, QStringLiteral("Player name cannot be empty.")};
+    }
+
+    const PlayerResult current = getPlayerById(playerId);
+    if (!current.ok) {
+        return current;
+    }
+    if (current.player.name == trimmed) {
+        return {true, current.player, QString()};
+    }
+
+    const PlayerResult duplicate = getPlayerByName(trimmed);
+    if (duplicate.ok && duplicate.player.id != playerId) {
+        return {false, {}, QStringLiteral("A player named '%1' already exists.").arg(trimmed)};
+    }
+
+    QSqlQuery query(m_db);
+    query.prepare(QStringLiteral("UPDATE players SET name = :name WHERE id = :id;"));
+    query.bindValue(QStringLiteral(":name"), trimmed);
+    query.bindValue(QStringLiteral(":id"), playerId);
+
+    if (!query.exec()) {
+        return {false, {}, QStringLiteral("Failed to rename player: %1").arg(query.lastError().text())};
+    }
+
+    PlayerRecord updated = current.player;
+    updated.name = trimmed;
+    return {true, updated, QString()};
+}
+
+bool DatabaseManager::deletePlayer(qint64 playerId, QString *errorMessage)
+{
+    if (!ensureOpen(errorMessage)) {
+        return false;
+    }
+    if (playerId <= 0) {
+        setError(errorMessage, QStringLiteral("Invalid player id."));
+        return false;
+    }
+
+    QSqlQuery query(m_db);
+    query.prepare(QStringLiteral("DELETE FROM players WHERE id = :id;"));
+    query.bindValue(QStringLiteral(":id"), playerId);
+
+    if (!query.exec()) {
+        setError(errorMessage, QStringLiteral("Failed to delete player: %1").arg(query.lastError().text()));
+        return false;
+    }
+    if (query.numRowsAffected() <= 0) {
+        setError(errorMessage, QStringLiteral("Player id %1 not found.").arg(playerId));
+        return false;
+    }
+
+    return true;
+}
+
 DatabaseManager::PlayerResult DatabaseManager::getPlayerById(qint64 playerId) const
 {
     QString err;

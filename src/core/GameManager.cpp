@@ -94,6 +94,37 @@ DatabaseManager::PlayerResult GameManager::createAndSelectPlayer(const QString &
     return res;
 }
 
+DatabaseManager::PlayerResult GameManager::renamePlayer(qint64 playerId, const QString &newName)
+{
+    if (m_db == nullptr || !m_db->isOpen()) {
+        return {false, {}, QStringLiteral("Database is not open.")};
+    }
+    const DatabaseManager::PlayerResult res = m_db->renamePlayer(playerId, newName);
+    if (res.ok && m_currentPlayer.id == playerId) {
+        m_currentPlayer = res.player;
+        emit playerChanged(m_currentPlayer.id);
+    }
+    return res;
+}
+
+bool GameManager::deletePlayer(qint64 playerId, QString *errorMessage)
+{
+    if (m_db == nullptr || !m_db->isOpen()) {
+        if (errorMessage != nullptr) {
+            *errorMessage = QStringLiteral("Database is not open.");
+        }
+        return false;
+    }
+    if (!m_db->deletePlayer(playerId, errorMessage)) {
+        return false;
+    }
+    if (m_currentPlayer.id == playerId) {
+        m_currentPlayer = DatabaseManager::PlayerRecord{};
+        emit playerChanged(-1);
+    }
+    return true;
+}
+
 DatabaseManager::PlayerResult GameManager::selectPlayerById(qint64 playerId)
 {
     if (m_db == nullptr || !m_db->isOpen()) {

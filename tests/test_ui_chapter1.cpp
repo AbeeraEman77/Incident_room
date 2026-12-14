@@ -1,17 +1,21 @@
 #include <QtTest/QtTest>
 
+#include <QApplication>
 #include <QDir>
 #include <QFile>
 #include <QGroupBox>
+#include <QInputDialog>
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QLabel>
 #include <QLineEdit>
 #include <QListWidget>
+#include <QMessageBox>
 #include <QProcess>
 #include <QPushButton>
 #include <QTemporaryDir>
+#include <QTimer>
 
 #include "core/FlagChecker.h"
 #include "core/LogAnalyzer.h"
@@ -46,6 +50,7 @@ class TestUiChapter1 : public QObject
 
 private slots:
     void createPlayerSolveChapter1UnlockChapter2AndRestart();
+    void manageProfilesRenameAndDeleteInUi();
 };
 
 void TestUiChapter1::createPlayerSolveChapter1UnlockChapter2AndRestart()
@@ -167,6 +172,85 @@ void TestUiChapter1::createPlayerSolveChapter1UnlockChapter2AndRestart()
     QCOMPARE(restarted.caseMapScreen()->statusTextForChallenge(QStringLiteral("ch2-placeholder")),
              QStringLiteral("Unlocked"));
     QVERIFY(restarted.caseMapScreen()->playerSummaryLabel()->text().contains(QStringLiteral("100")));
+}
+
+void TestUiChapter1::manageProfilesRenameAndDeleteInUi()
+{
+    QTemporaryDir tempDir;
+    QVERIFY(tempDir.isValid());
+
+    const QString challengesDir = QDir(tempDir.path()).filePath(QStringLiteral("challenges"));
+    const QString dbPath = QDir(tempDir.path()).filePath(QStringLiteral("ui_profiles.db"));
+    QVERIFY(QDir().mkpath(challengesDir));
+
+    {
+        MainWindow window(dbPath, challengesDir);
+        QVERIFY2(window.isInitialized(), qPrintable(window.initError()));
+        window.show();
+
+        StartScreen *start = window.startScreen();
+        QVERIFY(!start->selectButton()->isEnabled());
+        QVERIFY(!start->renameButton()->isEnabled());
+        QVERIFY(!start->deleteButton()->isEnabled());
+
+        // Create two analyst profiles and return to Start screen
+        start->nameInput()->setText(QStringLiteral("AnalystA"));
+        QTest::mouseClick(start->createButton(), Qt::LeftButton);
+        QCOMPARE(window.activeScreen(), static_cast<QWidget *>(window.caseMapScreen()));
+        QTest::mouseClick(window.caseMapScreen()->switchPlayerButton(), Qt::LeftButton);
+        QCOMPARE(window.activeScreen(), static_cast<QWidget *>(start));
+
+        start->nameInput()->setText(QStringLiteral("AnalystB"));
+        QTest::mouseClick(start->createButton(), Qt::LeftButton);
+        QTest::mouseClick(window.caseMapScreen()->switchPlayerButton(), Qt::LeftButton);
+
+        QCOMPARE(start->playersList()->count(), 2);
+        start->playersList()->setCurrentRow(0);
+        QVERIFY(start->selectButton()->isEnabled());
+        QVERIFY(start->renameButton()->isEnabled());
+        QVERIFY(start->deleteButton()->isEnabled());
+
+        // Rename AnalystA -> AnalystA_Renamed via modal QInputDialog
+        QTimer::singleShot(0, &window, []() {
+            if (auto *dlg = qobject_cast<QInputDialog *>(QApplication::activeModalWidget())) {
+                dlg->setTextValue(QStringLiteral("AnalystA_Renamed"));
+                dlg->accept();
+            }
+        });
+        QTest::mouseClick(start->renameButton(), Qt::LeftButton);
+        QVERIFY(start->playersList()->item(0)->text().startsWith(QStringLiteral("AnalystA_Renamed")));
+
+        // Cancel delete when choosing No
+        start->playersList()->setCurrentRow(0);
+        QTimer::singleShot(0, &window, []() {
+            if (auto *box = qobject_cast<QMessageBox *>(QApplication::activeModalWidget())) {
+                if (QAbstractButton *noBtn = box->button(QMessageBox::No)) {
+                    noBtn->click();
+                }
+            }
+        });
+        QTest::mouseClick(start->deleteButton(), Qt::LeftButton);
+        QCOMPARE(start->playersList()->count(), 2);
+
+        // Confirm delete when choosing Yes
+        start->playersList()->setCurrentRow(0);
+        QTimer::singleShot(0, &window, []() {
+            if (auto *box = qobject_cast<QMessageBox *>(QApplication::activeModalWidget())) {
+                if (QAbstractButton *yesBtn = box->button(QMessageBox::Yes)) {
+                    yesBtn->click();
+                }
+            }
+        });
+        QTest::mouseClick(start->deleteButton(), Qt::LeftButton);
+        QCOMPARE(start->playersList()->count(), 1);
+        QVERIFY(start->playersList()->item(0)->text().startsWith(QStringLiteral("AnalystB")));
+    }
+
+    // Verify deletion persists across restart
+    MainWindow restarted(dbPath, challengesDir);
+    QVERIFY2(restarted.isInitialized(), qPrintable(restarted.initError()));
+    QCOMPARE(restarted.startScreen()->playersList()->count(), 1);
+    QVERIFY(restarted.startScreen()->playersList()->item(0)->text().startsWith(QStringLiteral("AnalystB")));
 }
 
 QTEST_MAIN(TestUiChapter1)

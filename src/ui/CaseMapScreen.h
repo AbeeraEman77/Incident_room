@@ -23,6 +23,7 @@ public:
     QPushButton *openButtonForChallenge(const QString &challengeId) const;
     QPushButton *scoreboardButton() const;
     QPushButton *editorButton() const;
+    QPushButton *switchPlayerButton() const;
     QLabel *playerSummaryLabel() const;
     QLabel *loadWarningLabel() const;
 

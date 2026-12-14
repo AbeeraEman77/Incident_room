@@ -370,9 +370,9 @@ C:/Projects/Incident_room/src/core/GameManager.h
  mdp:C:/Qt/Tools/mingw1510_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:C:/Qt/Tools/mingw1510_64/x86_64-w64-mingw32/include/wchar.h
 C:/Projects/Incident_room/src/core/HexInspector.h
-C:/Projects/Incident_room/src/core/FlagChecker.cpp
-C:/Projects/Incident_room/src/core/Challenge.cpp
 C:/Projects/Incident_room/src/core/LogAnalyzer.h
+C:/Projects/Incident_room/src/core/Challenge.cpp
+C:/Projects/Incident_room/src/core/FlagChecker.cpp
 C:/Projects/Incident_room/src/core/ScoreManager.h
 C:/Projects/Incident_room/src/core/StegoExtractor.h
 C:/Projects/Incident_room/src/core/WordlistTester.h
@@ -744,8 +744,8 @@ C:/Projects/Incident_room/src/core/WordlistTester.h
  mdp:C:/Qt/Tools/mingw1510_64/x86_64-w64-mingw32/include/time.h
  mdp:C:/Qt/Tools/mingw1510_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:C:/Qt/Tools/mingw1510_64/x86_64-w64-mingw32/include/wchar.h
-C:/Projects/Incident_room/src/core/ChallengeCreator.cpp
 C:/Projects/Incident_room/src/core/AppInfo.cpp
+C:/Projects/Incident_room/src/core/ChallengeCreator.cpp
 C:/Projects/Incident_room/src/core/ChallengeLoader.cpp
 C:/Projects/Incident_room/src/core/DatabaseManager.cpp
 C:/Projects/Incident_room/src/core/Decoder.cpp

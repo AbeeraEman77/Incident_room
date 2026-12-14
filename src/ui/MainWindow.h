@@ -43,6 +43,8 @@ public:
 private slots:
     void handleCreatePlayer(const QString &name);
     void handleSelectPlayer(qint64 playerId);
+    void handleRenamePlayer(qint64 playerId, const QString &newName);
+    void handleDeletePlayer(qint64 playerId);
     void handleSwitchPlayer();
     void handleOpenChallenge(const QString &challengeId);
     void handleBackToCaseMap();

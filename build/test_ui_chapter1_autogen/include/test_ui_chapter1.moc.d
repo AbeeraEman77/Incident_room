@@ -37,6 +37,7 @@ C:/Projects/Incident_room/build/test_ui_chapter1_autogen/include/test_ui_chapter
   C:/Qt/6.12.1/mingw_64/include/QtCore/QString \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QStringList \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QTemporaryDir \
+  C:/Qt/6.12.1/mingw_64/include/QtCore/QTimer \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QVariant \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QtCore \
   C:/Qt/6.12.1/mingw_64/include/QtCore/QtCoreDepends \
@@ -412,11 +413,14 @@ C:/Projects/Incident_room/build/test_ui_chapter1_autogen/include/test_ui_chapter
   C:/Qt/6.12.1/mingw_64/include/QtTest/qttestglobal.h \
   C:/Qt/6.12.1/mingw_64/include/QtTest/qttestlib-config.h \
   C:/Qt/6.12.1/mingw_64/include/QtTest/qttestversion.h \
+  C:/Qt/6.12.1/mingw_64/include/QtWidgets/QApplication \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/QGroupBox \
+  C:/Qt/6.12.1/mingw_64/include/QtWidgets/QInputDialog \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/QLabel \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/QLineEdit \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/QListWidget \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/QMainWindow \
+  C:/Qt/6.12.1/mingw_64/include/QtWidgets/QMessageBox \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/QPushButton \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/QSizePolicy \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/QWidget \
@@ -427,13 +431,17 @@ C:/Projects/Incident_room/build/test_ui_chapter1_autogen/include/test_ui_chapter
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qabstractslider.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qabstractspinbox.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qapplication.h \
+  C:/Qt/6.12.1/mingw_64/include/QtWidgets/qdialog.h \
+  C:/Qt/6.12.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qframe.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qgroupbox.h \
+  C:/Qt/6.12.1/mingw_64/include/QtWidgets/qinputdialog.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qlabel.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qlineedit.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qlistview.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qlistwidget.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qmainwindow.h \
+  C:/Qt/6.12.1/mingw_64/include/QtWidgets/qmessagebox.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qpushbutton.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qrubberband.h \
   C:/Qt/6.12.1/mingw_64/include/QtWidgets/qsizepolicy.h \

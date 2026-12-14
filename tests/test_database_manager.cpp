@@ -14,6 +14,7 @@ private slots:
     void rejectDuplicatePlayer();
     void rejectDoubleSolveAndPreserveOriginal();
     void scoreboardOrderingAndTieBreaking();
+    void renameAndDeletePlayerCascades();
     void rejectBadInputsAndClosedDatabase();
 };
 
@@ -177,6 +178,62 @@ void TestDatabaseManager::scoreboardOrderingAndTieBreaking()
     QCOMPARE(board.at(4).totalPoints, 0);
     QCOMPARE(board.at(5).playerName, QStringLiteral("ZeroLater"));
     QCOMPARE(board.at(5).totalPoints, 0);
+}
+
+void TestDatabaseManager::renameAndDeletePlayerCascades()
+{
+    QTemporaryDir tempDir;
+    QVERIFY(tempDir.isValid());
+    const QString dbPath = QDir(tempDir.path()).filePath(QStringLiteral("manage_players.db"));
+
+    DatabaseManager db;
+    QString err;
+    QVERIFY2(db.open(dbPath, &err), qPrintable(err));
+
+    const auto alice = db.createPlayer(QStringLiteral("Alice"), 100);
+    const auto bob = db.createPlayer(QStringLiteral("Bob"), 200);
+    QVERIFY(alice.ok && bob.ok);
+
+    QVERIFY(db.saveProgress({alice.player.id, QStringLiteral("ch1-recon"),
+                             QStringLiteral("solved"), 0, 1, 300}, &err));
+    QCOMPARE(db.recordSolve(alice.player.id, QStringLiteral("ch1-recon"), 100, 400, &err),
+             DatabaseManager::RecordSolveStatus::Saved);
+    QCOMPARE(db.recordSolve(bob.player.id, QStringLiteral("ch1-recon"), 100, 500, &err),
+             DatabaseManager::RecordSolveStatus::Saved);
+
+    // Reject duplicate / empty / missing rename
+    QVERIFY(!db.renamePlayer(alice.player.id, QStringLiteral("   ")).ok);
+    QVERIFY(!db.renamePlayer(alice.player.id, QStringLiteral("Bob")).ok);
+    QVERIFY(!db.renamePlayer(9999, QStringLiteral("Ghost")).ok);
+
+    // Rename Alice -> AliceUpdated
+    const auto renamed = db.renamePlayer(alice.player.id, QStringLiteral("  AliceUpdated  "));
+    QVERIFY2(renamed.ok, qPrintable(renamed.errorMessage));
+    QCOMPARE(renamed.player.name, QStringLiteral("AliceUpdated"));
+
+    const auto boardAfterRename = db.loadScoreboard(&err);
+    QCOMPARE(boardAfterRename.size(), 2);
+    QCOMPARE(boardAfterRename.at(0).playerName, QStringLiteral("AliceUpdated"));
+
+    // Delete AliceUpdated and verify cascading cleanup while Bob remains
+    QVERIFY2(db.deletePlayer(alice.player.id, &err), qPrintable(err));
+    QVERIFY(!db.getPlayerById(alice.player.id).ok);
+
+    DatabaseManager::ProgressRecord loadedProg;
+    bool found = true;
+    QVERIFY(db.loadProgress(alice.player.id, QStringLiteral("ch1-recon"), loadedProg, found, &err));
+    QVERIFY(!found);
+    QVERIFY(db.loadSolvesForPlayer(alice.player.id, &err).isEmpty());
+
+    const auto remainingPlayers = db.listPlayers(&err);
+    QCOMPARE(remainingPlayers.size(), 1);
+    QCOMPARE(remainingPlayers.at(0).name, QStringLiteral("Bob"));
+    QCOMPARE(db.loadSolvesForPlayer(bob.player.id, &err).size(), 1);
+
+    // Reject deleting non-existent or invalid id
+    QVERIFY(!db.deletePlayer(alice.player.id, &err));
+    QVERIFY(!err.isEmpty());
+    QVERIFY(!db.deletePlayer(0, &err));
 }
 
 void TestDatabaseManager::rejectBadInputsAndClosedDatabase()

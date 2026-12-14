@@ -70,6 +70,8 @@ public:
     QString databasePath() const;
 
     PlayerResult createPlayer(const QString &name, qint64 createdAtMs = 0);
+    PlayerResult renamePlayer(qint64 playerId, const QString &newName);
+    bool deletePlayer(qint64 playerId, QString *errorMessage = nullptr);
     PlayerResult getPlayerById(qint64 playerId) const;
     PlayerResult getPlayerByName(const QString &name) const;
     QList<PlayerRecord> listPlayers(QString *errorMessage = nullptr) const;
