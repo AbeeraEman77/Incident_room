@@ -1,0 +1,8 @@
+Oct 14 07:45:10 app-srv-01 sftp-server[1140]: TRANSFER user=ops_alice from 198.51.100.12 action=UPLOAD file=/srv/releases/config.yml bytes=4120 status=SUCCESS
+Oct 14 08:05:44 app-srv-01 sftp-server[1235]: TRANSFER user=dev_marcus from 198.51.100.18 action=DOWNLOAD file=/srv/builds/app-v2.tar.gz bytes=1840220 status=SUCCESS
+Oct 14 08:22:19 app-srv-01 sftp-server[1310]: TRANSFER user=deploy_bot from 192.0.2.15 action=UPLOAD file=/srv/releases/checksums.txt bytes=1024 status=SUCCESS
+Oct 14 08:36:50 app-srv-01 sftp-server[1382]: TRANSFER user=sec_nina from 198.51.100.24 action=DOWNLOAD file=/srv/reports/audit_q3.pdf bytes=290412 status=SUCCESS
+Oct 14 08:48:20 app-srv-01 sftp-server[1615]: session opened for local user backup_admin from 203.0.113.45 port 55102
+Oct 14 08:48:27 app-srv-01 sftp-server[1615]: TRANSFER user=backup_admin from 203.0.113.45 action=LIST path=/srv/finance status=SUCCESS
+Oct 14 08:48:34 app-srv-01 sftp-server[1615]: TRANSFER user=backup_admin from 203.0.113.45 action=DOWNLOAD file=payroll.csv bytes=482190 status=SUCCESS
+Oct 14 08:48:39 app-srv-01 sftp-server[1615]: session closed for local user backup_admin from 203.0.113.45

@@ -1,0 +1,22 @@
+{
+    "explanation": "Incident summary: An attacker at 203.0.113.45 brute-forced SSH credentials to compromise backup_admin and immediately downloaded payroll.csv via SFTP. Preventive controls include SSH key-only login, MFA, brute-force blocking, least-privilege access to finance directories, and real-time SFTP/egress alerting.",
+    "files": [
+        "auth.log",
+        "file_transfer.log"
+    ],
+    "flagFormat": "FLAG{account_method_file}",
+    "flagHash": "2cfe53955f33dff867e3049bad172047155f38a5ec81d9a0fa96ce6047faa7d9",
+    "hints": [
+        "Check auth.log for the account that received an Accepted password entry from 203.0.113.45.",
+        "Open file_transfer.log in the Log Viewer and filter by IP 203.0.113.45.",
+        "Combine the account name, 'bruteforce', and the downloaded filename into FLAG{account_method_file}."
+    ],
+    "id": "ch5-report",
+    "order": 5,
+    "points": 300,
+    "question": "Report the compromised account, attack method (written as bruteforce), and stolen file in the format FLAG{account_method_file}.",
+    "schemaVersion": 1,
+    "story": "You now have the full picture of the break-in. Correlate the initial SSH authentication log (auth.log) with the server's file-transfer log (file_transfer.log) to document exactly who was compromised, how the attacker entered, and which sensitive file was exfiltrated.",
+    "title": "Chapter 5: Final Incident Report",
+    "type": "story"
+}

@@ -1,0 +1,21 @@
+{
+    "explanation": "Least-significant-bit (LSB) steganography hides arbitrary data inside the lowest bit of RGB color channels without visibly changing the image. Detecting it requires statistical steganalysis, file integrity checks, or disabling metadata/image uploads from untrusted sources.",
+    "files": [
+        "office.png"
+    ],
+    "flagFormat": "FLAG{...}",
+    "flagHash": "1c720b7b9d0faa2fe44702ea454986a7a0d8c9594ee2268b1358c2b5389bf7e9",
+    "hints": [
+        "Open office.png using the Stego Extractor tab in the Investigation Toolbox.",
+        "Least-significant-bit (LSB) steganography hides data in the lowest bits of each R, G, B channel.",
+        "Click 'Extract Hidden Text' after loading office.png to read the embedded UTF-8 payload."
+    ],
+    "id": "ch3-hidden",
+    "order": 3,
+    "points": 200,
+    "question": "Extract the hidden message embedded in office.png.",
+    "schemaVersion": 1,
+    "story": "Following the decoded lead, you checked backup_admin's shared folder and recovered an innocent-looking image named office.png. Suspiciously, its pixel data is slightly larger than usual—check whether text was concealed inside it.",
+    "title": "Chapter 3: Picture Imperfect",
+    "type": "story"
+}

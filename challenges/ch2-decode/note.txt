@@ -1,0 +1,8 @@
+Recovered Draft Note (/home/backup_admin/note.txt)
+--------------------------------------------------
+Before transmitting our secret message, we always protect it in three steps:
+  1. Shift every letter forward by 3 positions in the alphabet.
+  2. XOR the bytes using our team codename: nightowl
+  3. Encode the masked bytes with Base64 for text transfer.
+
+Remember: to read intercepted.txt again, undo those three steps in reverse order.

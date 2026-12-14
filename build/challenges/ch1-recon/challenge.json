@@ -1,0 +1,21 @@
+{
+    "explanation": "The log shows a classic SSH brute-force attack from 203.0.113.45: dozens of rapid failed password attempts across common usernames followed by a successful login for backup_admin. Defenses include disabling password authentication in favor of SSH keys, enforcing MFA, and rate-limiting repeated failed logins (e.g., fail2ban).",
+    "files": [
+        "auth.log"
+    ],
+    "flagFormat": "FLAG{xxx.xxx.xxx.xxx}",
+    "flagHash": "b77371f61cf77960bb36ece7332bb202c8108831c4181cecaecb3a2d54702d2d",
+    "hints": [
+        "Open auth.log in the Log Viewer and check the Failed Logins per IP table.",
+        "Normal staff IPs have at most 3 failed attempts. Look for the outlier IP with dozens of failures.",
+        "Filter by Failure or search for backup_admin to confirm which IP succeeded right after the brute force."
+    ],
+    "id": "ch1-recon",
+    "order": 1,
+    "points": 100,
+    "question": "Examine auth.log and find the attacker's IP address.",
+    "schemaVersion": 1,
+    "story": "At 08:50 this morning, the administrator of app-srv-01 noticed an unusual SSH login alert. The server's authentication log has been exported to auth.log. Your first task is to separate normal morning activity from the intrusion and identify the external IP address behind the attack.",
+    "title": "Chapter 1: Suspicious Knock",
+    "type": "story"
+}

@@ -1,0 +1,22 @@
+{
+    "explanation": "Layered obfuscation (Caesar -> XOR -> Base64) must always be reversed in exact LIFO order (Base64 Decode -> XOR with key -> Caesar Decode). Encoding and simple XOR masking are not strong encryption because keys can be leaked or recovered.",
+    "files": [
+        "note.txt",
+        "intercepted.txt"
+    ],
+    "flagFormat": "FLAG{...}",
+    "flagHash": "400d6a1cef1ee99681a67666e75c2772064f6ac01183fd9ff74c14e757d2a4a4",
+    "hints": [
+        "Read note.txt first. Because encoding ended with Base64, decoding must start with Base64 Decode.",
+        "After Base64 Decode, the output contains non-printable bytes. Click 'Use Output as Input' and XOR with key 'nightowl'.",
+        "Pass the XOR output back into Input and apply Caesar Decode with shift 3."
+    ],
+    "id": "ch2-decode",
+    "order": 2,
+    "points": 150,
+    "question": "Reverse the multi-layer encoding in intercepted.txt using the details from note.txt.",
+    "schemaVersion": 1,
+    "story": "Inside backup_admin's home directory, you found an encoded payload (intercepted.txt) alongside a short instructions memo (note.txt). Decode the message to uncover where the attacker hid the next clue.",
+    "title": "Chapter 2: Nightowl's Cipher",
+    "type": "story"
+}

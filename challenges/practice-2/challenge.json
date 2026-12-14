@@ -1,0 +1,20 @@
+{
+    "explanation": "Hex viewers display raw binary files with byte offsets, hexadecimal values, and printable ASCII side by side—essential for inspecting binary captures and file headers.",
+    "files": [
+        "dump.bin"
+    ],
+    "flagFormat": "FLAG{...}",
+    "flagHash": "a07e073899fa669b63fa15aeef0b7a08f2f5e79d312570ab00825ab92719a800",
+    "hints": [
+        "Open dump.bin in the Hex Viewer tab of the Investigation Toolbox.",
+        "Scan the right-hand ASCII column around offset 00000060 for readable characters."
+    ],
+    "id": "practice-2",
+    "order": 2,
+    "points": 50,
+    "question": "Inspect dump.bin in the Hex Viewer and recover the ASCII flag.",
+    "schemaVersion": 1,
+    "story": "A small 256-byte binary capture (dump.bin) was recovered from a temp buffer. Text editors struggle with null and binary bytes—inspect the raw bytes instead.",
+    "title": "Practice 2: Raw Memory Dump",
+    "type": "practice"
+}

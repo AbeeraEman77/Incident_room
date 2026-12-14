@@ -1,0 +1,227 @@
+Oct 14 07:30:00 app-srv-01 sshd[1100]: Accepted publickey for ops_alice from 198.51.100.12 port 41000 ssh2
+Oct 14 07:30:18 app-srv-01 sshd[1100]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:30:30 app-srv-01 CRON[1101]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:30:37 app-srv-01 sshd[1102]: Accepted publickey for dev_marcus from 198.51.100.18 port 41017 ssh2
+Oct 14 07:30:55 app-srv-01 sshd[1102]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:31:07 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:31:16 app-srv-01 sshd[1103]: Accepted publickey for sec_nina from 198.51.100.24 port 41034 ssh2
+Oct 14 07:31:34 app-srv-01 sshd[1103]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 07:31:46 app-srv-01 CRON[1104]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:31:53 app-srv-01 sshd[1105]: Accepted publickey for deploy_bot from 192.0.2.15 port 41051 ssh2
+Oct 14 07:32:11 app-srv-01 sshd[1105]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 07:32:23 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:32:32 app-srv-01 sshd[1106]: Accepted publickey for ops_alice from 198.51.100.12 port 41068 ssh2
+Oct 14 07:32:50 app-srv-01 sshd[1106]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:33:02 app-srv-01 CRON[1107]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:33:09 app-srv-01 sshd[1108]: Accepted publickey for dev_marcus from 198.51.100.18 port 41085 ssh2
+Oct 14 07:33:27 app-srv-01 sshd[1108]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:33:39 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:33:48 app-srv-01 sshd[1109]: Accepted publickey for sec_nina from 198.51.100.24 port 41102 ssh2
+Oct 14 07:34:06 app-srv-01 sshd[1109]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 07:34:18 app-srv-01 CRON[1110]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:34:25 app-srv-01 sshd[1111]: Failed password for dev_marcus from 198.51.100.18 port 41119 ssh2
+Oct 14 07:34:29 app-srv-01 sshd[1111]: Accepted publickey for deploy_bot from 192.0.2.15 port 41119 ssh2
+Oct 14 07:34:47 app-srv-01 sshd[1111]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 07:34:59 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:35:08 app-srv-01 sshd[1112]: Accepted publickey for ops_alice from 198.51.100.12 port 41136 ssh2
+Oct 14 07:35:26 app-srv-01 sshd[1112]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:35:38 app-srv-01 CRON[1113]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:35:45 app-srv-01 sshd[1114]: Accepted publickey for dev_marcus from 198.51.100.18 port 41153 ssh2
+Oct 14 07:36:03 app-srv-01 sshd[1114]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:36:15 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:36:24 app-srv-01 sshd[1115]: Accepted publickey for sec_nina from 198.51.100.24 port 41170 ssh2
+Oct 14 07:36:42 app-srv-01 sshd[1115]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 07:36:54 app-srv-01 CRON[1116]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:37:01 app-srv-01 sshd[1117]: Accepted publickey for deploy_bot from 192.0.2.15 port 41187 ssh2
+Oct 14 07:37:19 app-srv-01 sshd[1117]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 07:37:31 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:37:40 app-srv-01 sshd[1118]: Failed password for invalid user temp_intern from 192.0.2.30 port 41204 ssh2
+Oct 14 07:37:45 app-srv-01 sshd[1118]: Accepted publickey for ops_alice from 198.51.100.12 port 41204 ssh2
+Oct 14 07:38:03 app-srv-01 sshd[1118]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:38:15 app-srv-01 CRON[1119]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:38:22 app-srv-01 sshd[1120]: Accepted publickey for dev_marcus from 198.51.100.18 port 41221 ssh2
+Oct 14 07:38:40 app-srv-01 sshd[1120]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:38:52 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:39:01 app-srv-01 sshd[1121]: Accepted publickey for sec_nina from 198.51.100.24 port 41238 ssh2
+Oct 14 07:39:19 app-srv-01 sshd[1121]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 07:39:31 app-srv-01 CRON[1122]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:39:38 app-srv-01 sshd[1123]: Accepted publickey for deploy_bot from 192.0.2.15 port 41255 ssh2
+Oct 14 07:39:56 app-srv-01 sshd[1123]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 07:40:08 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:40:17 app-srv-01 sshd[1124]: Accepted publickey for ops_alice from 198.51.100.12 port 41272 ssh2
+Oct 14 07:40:35 app-srv-01 sshd[1124]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:40:47 app-srv-01 CRON[1125]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:40:54 app-srv-01 sshd[1126]: Accepted publickey for dev_marcus from 198.51.100.18 port 41289 ssh2
+Oct 14 07:41:12 app-srv-01 sshd[1126]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:41:24 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:41:33 app-srv-01 sshd[1127]: Accepted publickey for sec_nina from 198.51.100.24 port 41306 ssh2
+Oct 14 07:41:51 app-srv-01 sshd[1127]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 07:42:03 app-srv-01 CRON[1128]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:42:10 app-srv-01 sshd[1129]: Accepted publickey for deploy_bot from 192.0.2.15 port 41323 ssh2
+Oct 14 07:42:28 app-srv-01 sshd[1129]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 07:42:40 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:42:49 app-srv-01 sshd[1130]: Accepted publickey for ops_alice from 198.51.100.12 port 41340 ssh2
+Oct 14 07:43:07 app-srv-01 sshd[1130]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:43:19 app-srv-01 CRON[1131]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:43:26 app-srv-01 sshd[1132]: Failed password for dev_marcus from 198.51.100.18 port 41357 ssh2
+Oct 14 07:43:30 app-srv-01 sshd[1132]: Accepted publickey for dev_marcus from 198.51.100.18 port 41357 ssh2
+Oct 14 07:43:48 app-srv-01 sshd[1132]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:44:00 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:44:09 app-srv-01 sshd[1133]: Accepted publickey for sec_nina from 198.51.100.24 port 41374 ssh2
+Oct 14 07:44:27 app-srv-01 sshd[1133]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 07:44:39 app-srv-01 CRON[1134]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:44:46 app-srv-01 sshd[1135]: Accepted publickey for deploy_bot from 192.0.2.15 port 41391 ssh2
+Oct 14 07:45:04 app-srv-01 sshd[1135]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 07:45:16 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:45:25 app-srv-01 sshd[1136]: Accepted publickey for ops_alice from 198.51.100.12 port 41408 ssh2
+Oct 14 07:45:43 app-srv-01 sshd[1136]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:45:55 app-srv-01 CRON[1137]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:46:02 app-srv-01 sshd[1138]: Accepted publickey for dev_marcus from 198.51.100.18 port 41425 ssh2
+Oct 14 07:46:20 app-srv-01 sshd[1138]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:46:32 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:46:41 app-srv-01 sshd[1139]: Accepted publickey for sec_nina from 198.51.100.24 port 41442 ssh2
+Oct 14 07:46:59 app-srv-01 sshd[1139]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 07:47:11 app-srv-01 CRON[1140]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:47:18 app-srv-01 sshd[1141]: Accepted publickey for deploy_bot from 192.0.2.15 port 41459 ssh2
+Oct 14 07:47:36 app-srv-01 sshd[1141]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 07:47:48 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:47:57 app-srv-01 sshd[1142]: Accepted publickey for ops_alice from 198.51.100.12 port 41476 ssh2
+Oct 14 07:48:15 app-srv-01 sshd[1142]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:48:27 app-srv-01 CRON[1143]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:48:34 app-srv-01 sshd[1144]: Failed password for invalid user temp_intern from 192.0.2.30 port 41493 ssh2
+Oct 14 07:48:39 app-srv-01 sshd[1144]: Accepted publickey for dev_marcus from 198.51.100.18 port 41493 ssh2
+Oct 14 07:48:57 app-srv-01 sshd[1144]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:49:09 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:49:18 app-srv-01 sshd[1145]: Accepted publickey for sec_nina from 198.51.100.24 port 41510 ssh2
+Oct 14 07:49:36 app-srv-01 sshd[1145]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 07:49:48 app-srv-01 CRON[1146]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:49:55 app-srv-01 sshd[1147]: Accepted publickey for deploy_bot from 192.0.2.15 port 41527 ssh2
+Oct 14 07:50:13 app-srv-01 sshd[1147]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 07:50:25 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:50:34 app-srv-01 sshd[1148]: Accepted publickey for ops_alice from 198.51.100.12 port 41544 ssh2
+Oct 14 07:50:52 app-srv-01 sshd[1148]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:51:04 app-srv-01 CRON[1149]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:51:11 app-srv-01 sshd[1150]: Accepted publickey for dev_marcus from 198.51.100.18 port 41561 ssh2
+Oct 14 07:51:29 app-srv-01 sshd[1150]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:51:41 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:51:50 app-srv-01 sshd[1151]: Accepted publickey for sec_nina from 198.51.100.24 port 41578 ssh2
+Oct 14 07:52:08 app-srv-01 sshd[1151]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 07:52:20 app-srv-01 CRON[1152]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:52:27 app-srv-01 sshd[1153]: Accepted publickey for deploy_bot from 192.0.2.15 port 41595 ssh2
+Oct 14 07:52:45 app-srv-01 sshd[1153]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 07:52:57 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:53:06 app-srv-01 sshd[1154]: Accepted publickey for ops_alice from 198.51.100.12 port 41612 ssh2
+Oct 14 07:53:24 app-srv-01 sshd[1154]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:53:36 app-srv-01 CRON[1155]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:53:43 app-srv-01 sshd[1156]: Accepted publickey for dev_marcus from 198.51.100.18 port 41629 ssh2
+Oct 14 07:54:01 app-srv-01 sshd[1156]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:54:13 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:54:22 app-srv-01 sshd[1157]: Accepted publickey for sec_nina from 198.51.100.24 port 41646 ssh2
+Oct 14 07:54:40 app-srv-01 sshd[1157]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 07:54:52 app-srv-01 CRON[1158]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:54:59 app-srv-01 sshd[1159]: Accepted publickey for deploy_bot from 192.0.2.15 port 41663 ssh2
+Oct 14 07:55:17 app-srv-01 sshd[1159]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 07:55:29 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:55:38 app-srv-01 sshd[1160]: Accepted publickey for ops_alice from 198.51.100.12 port 41680 ssh2
+Oct 14 07:55:56 app-srv-01 sshd[1160]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:56:08 app-srv-01 CRON[1161]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:56:15 app-srv-01 sshd[1162]: Accepted publickey for dev_marcus from 198.51.100.18 port 41697 ssh2
+Oct 14 07:56:33 app-srv-01 sshd[1162]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:56:45 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:56:54 app-srv-01 sshd[1163]: Accepted publickey for sec_nina from 198.51.100.24 port 41714 ssh2
+Oct 14 07:57:12 app-srv-01 sshd[1163]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 07:57:24 app-srv-01 CRON[1164]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:57:31 app-srv-01 sshd[1165]: Failed password for invalid user temp_intern from 192.0.2.30 port 41731 ssh2
+Oct 14 07:57:36 app-srv-01 sshd[1165]: Accepted publickey for deploy_bot from 192.0.2.15 port 41731 ssh2
+Oct 14 07:57:54 app-srv-01 sshd[1165]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 07:58:06 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:58:15 app-srv-01 sshd[1166]: Accepted publickey for ops_alice from 198.51.100.12 port 41748 ssh2
+Oct 14 07:58:33 app-srv-01 sshd[1166]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 07:58:45 app-srv-01 CRON[1167]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 07:58:52 app-srv-01 sshd[1168]: Accepted publickey for dev_marcus from 198.51.100.18 port 41765 ssh2
+Oct 14 07:59:10 app-srv-01 sshd[1168]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 07:59:22 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 07:59:31 app-srv-01 sshd[1169]: Accepted publickey for sec_nina from 198.51.100.24 port 41782 ssh2
+Oct 14 07:59:49 app-srv-01 sshd[1169]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 08:00:01 app-srv-01 CRON[1170]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 08:00:08 app-srv-01 sshd[1171]: Accepted publickey for deploy_bot from 192.0.2.15 port 41799 ssh2
+Oct 14 08:00:26 app-srv-01 sshd[1171]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 08:00:38 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 08:00:47 app-srv-01 sshd[1172]: Accepted publickey for ops_alice from 198.51.100.12 port 41816 ssh2
+Oct 14 08:01:05 app-srv-01 sshd[1172]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 08:01:17 app-srv-01 CRON[1173]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 08:01:24 app-srv-01 sshd[1174]: Accepted publickey for dev_marcus from 198.51.100.18 port 41833 ssh2
+Oct 14 08:01:42 app-srv-01 sshd[1174]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 08:01:54 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 08:02:03 app-srv-01 sshd[1175]: Accepted publickey for sec_nina from 198.51.100.24 port 41850 ssh2
+Oct 14 08:02:21 app-srv-01 sshd[1175]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 08:02:33 app-srv-01 CRON[1176]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 08:02:40 app-srv-01 sshd[1177]: Accepted publickey for deploy_bot from 192.0.2.15 port 41867 ssh2
+Oct 14 08:02:58 app-srv-01 sshd[1177]: pam_unix(sshd:session): session opened for user deploy_bot by (uid=0)
+Oct 14 08:03:10 app-srv-01 sudo: deploy_bot : TTY=pts/0 ; PWD=/home/deploy_bot ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 08:03:19 app-srv-01 sshd[1178]: Accepted publickey for ops_alice from 198.51.100.12 port 41884 ssh2
+Oct 14 08:03:37 app-srv-01 sshd[1178]: pam_unix(sshd:session): session opened for user ops_alice by (uid=0)
+Oct 14 08:03:49 app-srv-01 CRON[1179]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 08:03:56 app-srv-01 sshd[1180]: Accepted publickey for dev_marcus from 198.51.100.18 port 41901 ssh2
+Oct 14 08:04:14 app-srv-01 sshd[1180]: pam_unix(sshd:session): session opened for user dev_marcus by (uid=0)
+Oct 14 08:04:26 app-srv-01 sudo: dev_marcus : TTY=pts/0 ; PWD=/home/dev_marcus ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Oct 14 08:04:35 app-srv-01 sshd[1181]: Accepted publickey for sec_nina from 198.51.100.24 port 41918 ssh2
+Oct 14 08:04:53 app-srv-01 sshd[1181]: pam_unix(sshd:session): session opened for user sec_nina by (uid=0)
+Oct 14 08:05:05 app-srv-01 CRON[1182]: pam_unix(cron:session): session opened for user root by (uid=0)
+Oct 14 08:05:12 app-srv-01 sshd[1183]: Failed password for root from 203.0.113.45 port 54000 ssh2
+Oct 14 08:05:14 app-srv-01 sshd[1184]: Failed password for invalid user admin from 203.0.113.45 port 54003 ssh2
+Oct 14 08:05:16 app-srv-01 sshd[1185]: Failed password for invalid user support from 203.0.113.45 port 54006 ssh2
+Oct 14 08:05:18 app-srv-01 sshd[1186]: Failed password for invalid user postgres from 203.0.113.45 port 54009 ssh2
+Oct 14 08:05:20 app-srv-01 sshd[1187]: Failed password for invalid user ubuntu from 203.0.113.45 port 54012 ssh2
+Oct 14 08:05:22 app-srv-01 sshd[1188]: Failed password for backup_admin from 203.0.113.45 port 54015 ssh2
+Oct 14 08:05:24 app-srv-01 sshd[1189]: Failed password for root from 203.0.113.45 port 54018 ssh2
+Oct 14 08:05:26 app-srv-01 sshd[1190]: Failed password for invalid user admin from 203.0.113.45 port 54021 ssh2
+Oct 14 08:05:28 app-srv-01 sshd[1191]: Failed password for invalid user support from 203.0.113.45 port 54024 ssh2
+Oct 14 08:05:30 app-srv-01 sshd[1192]: Failed password for invalid user postgres from 203.0.113.45 port 54027 ssh2
+Oct 14 08:05:32 app-srv-01 sshd[1193]: Failed password for invalid user ubuntu from 203.0.113.45 port 54030 ssh2
+Oct 14 08:05:34 app-srv-01 sshd[1194]: Failed password for backup_admin from 203.0.113.45 port 54033 ssh2
+Oct 14 08:05:36 app-srv-01 sshd[1195]: Failed password for root from 203.0.113.45 port 54036 ssh2
+Oct 14 08:05:38 app-srv-01 sshd[1196]: Failed password for invalid user admin from 203.0.113.45 port 54039 ssh2
+Oct 14 08:05:40 app-srv-01 sshd[1197]: Failed password for invalid user support from 203.0.113.45 port 54042 ssh2
+Oct 14 08:05:42 app-srv-01 sshd[1198]: Failed password for invalid user postgres from 203.0.113.45 port 54045 ssh2
+Oct 14 08:05:44 app-srv-01 sshd[1199]: Failed password for invalid user ubuntu from 203.0.113.45 port 54048 ssh2
+Oct 14 08:05:46 app-srv-01 sshd[1200]: Failed password for backup_admin from 203.0.113.45 port 54051 ssh2
+Oct 14 08:05:48 app-srv-01 sshd[1201]: Failed password for root from 203.0.113.45 port 54054 ssh2
+Oct 14 08:05:50 app-srv-01 sshd[1202]: Failed password for invalid user admin from 203.0.113.45 port 54057 ssh2
+Oct 14 08:05:52 app-srv-01 sshd[1203]: Failed password for invalid user support from 203.0.113.45 port 54060 ssh2
+Oct 14 08:05:54 app-srv-01 sshd[1204]: Failed password for invalid user postgres from 203.0.113.45 port 54063 ssh2
+Oct 14 08:05:56 app-srv-01 sshd[1205]: Failed password for invalid user ubuntu from 203.0.113.45 port 54066 ssh2
+Oct 14 08:05:58 app-srv-01 sshd[1206]: Failed password for backup_admin from 203.0.113.45 port 54069 ssh2
+Oct 14 08:06:00 app-srv-01 sshd[1207]: Failed password for root from 203.0.113.45 port 54072 ssh2
+Oct 14 08:06:02 app-srv-01 sshd[1208]: Failed password for invalid user admin from 203.0.113.45 port 54075 ssh2
+Oct 14 08:06:04 app-srv-01 sshd[1209]: Failed password for invalid user support from 203.0.113.45 port 54078 ssh2
+Oct 14 08:06:06 app-srv-01 sshd[1210]: Failed password for invalid user postgres from 203.0.113.45 port 54081 ssh2
+Oct 14 08:06:08 app-srv-01 sshd[1211]: Failed password for invalid user ubuntu from 203.0.113.45 port 54084 ssh2
+Oct 14 08:06:10 app-srv-01 sshd[1212]: Failed password for backup_admin from 203.0.113.45 port 54087 ssh2
+Oct 14 08:06:12 app-srv-01 sshd[1213]: Failed password for root from 203.0.113.45 port 54090 ssh2
+Oct 14 08:06:14 app-srv-01 sshd[1214]: Failed password for invalid user admin from 203.0.113.45 port 54093 ssh2
+Oct 14 08:06:16 app-srv-01 sshd[1215]: Failed password for invalid user support from 203.0.113.45 port 54096 ssh2
+Oct 14 08:06:18 app-srv-01 sshd[1216]: Failed password for invalid user postgres from 203.0.113.45 port 54099 ssh2
+Oct 14 08:06:20 app-srv-01 sshd[1217]: Failed password for invalid user ubuntu from 203.0.113.45 port 54102 ssh2
+Oct 14 08:06:22 app-srv-01 sshd[1218]: Failed password for backup_admin from 203.0.113.45 port 54105 ssh2
+Oct 14 08:06:24 app-srv-01 sshd[1219]: Failed password for root from 203.0.113.45 port 54108 ssh2
+Oct 14 08:06:26 app-srv-01 sshd[1220]: Failed password for invalid user admin from 203.0.113.45 port 54111 ssh2
+Oct 14 08:06:28 app-srv-01 sshd[1221]: Failed password for invalid user support from 203.0.113.45 port 54114 ssh2
+Oct 14 08:06:30 app-srv-01 sshd[1222]: Failed password for invalid user postgres from 203.0.113.45 port 54117 ssh2
+Oct 14 08:06:32 app-srv-01 sshd[1223]: Failed password for invalid user ubuntu from 203.0.113.45 port 54120 ssh2
+Oct 14 08:06:34 app-srv-01 sshd[1224]: Failed password for backup_admin from 203.0.113.45 port 54123 ssh2
+Oct 14 08:06:36 app-srv-01 sshd[1225]: Failed password for root from 203.0.113.45 port 54126 ssh2
+Oct 14 08:06:38 app-srv-01 sshd[1226]: Failed password for invalid user admin from 203.0.113.45 port 54129 ssh2
+Oct 14 08:06:40 app-srv-01 sshd[1227]: Failed password for invalid user support from 203.0.113.45 port 54132 ssh2
+Oct 14 08:06:42 app-srv-01 sshd[1228]: Failed password for invalid user postgres from 203.0.113.45 port 54135 ssh2
+Oct 14 08:06:44 app-srv-01 sshd[1229]: Failed password for invalid user ubuntu from 203.0.113.45 port 54138 ssh2
+Oct 14 08:06:46 app-srv-01 sshd[1230]: Failed password for backup_admin from 203.0.113.45 port 54141 ssh2
+Oct 14 08:06:48 app-srv-01 sshd[1231]: Failed password for root from 203.0.113.45 port 54144 ssh2
+Oct 14 08:06:50 app-srv-01 sshd[1232]: Failed password for invalid user admin from 203.0.113.45 port 54147 ssh2
+Oct 14 08:06:52 app-srv-01 sshd[1233]: Failed password for invalid user support from 203.0.113.45 port 54150 ssh2
+Oct 14 08:06:54 app-srv-01 sshd[1234]: Failed password for invalid user postgres from 203.0.113.45 port 54153 ssh2
+Oct 14 08:06:56 app-srv-01 sshd[1235]: Failed password for invalid user ubuntu from 203.0.113.45 port 54156 ssh2
+Oct 14 08:06:58 app-srv-01 sshd[1236]: Failed password for backup_admin from 203.0.113.45 port 54159 ssh2
+Oct 14 08:07:00 app-srv-01 sshd[1237]: Accepted password for backup_admin from 203.0.113.45 port 54892 ssh2
+Oct 14 08:07:01 app-srv-01 sshd[1237]: pam_unix(sshd:session): session opened for user backup_admin by (uid=0)
+Oct 14 08:07:16 app-srv-01 CRON[1238]: pam_unix(cron:session): session closed for user root

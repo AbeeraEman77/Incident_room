@@ -1,0 +1,23 @@
+{
+    "explanation": "Fast, unsalted hashes like raw SHA-256 allow rapid dictionary attacks against predictable personal passwords. Systems should store passwords using unique per-user salts and memory-hard key derivation functions such as Argon2 or bcrypt.",
+    "files": [
+        "clue.txt",
+        "target_hash.txt",
+        "wordlist.txt"
+    ],
+    "flagFormat": "FLAG{password}",
+    "flagHash": "82acc1367760b501f56fd1947318e2a386b04b7cd39319964e629f02469b0a5b",
+    "hints": [
+        "Open target_hash.txt and wordlist.txt in the Wordlist Tester tab.",
+        "Read clue.txt: personal details like a pet's name and adoption year are common weak password patterns.",
+        "Run the Wordlist Tester with target_hash.txt's digest and wordlist.txt, then wrap the match in FLAG{...}."
+    ],
+    "id": "ch4-password",
+    "order": 4,
+    "points": 250,
+    "question": "Recover the password matching target_hash.txt and submit it as FLAG{password}.",
+    "schemaVersion": 1,
+    "story": "You found an unsalted SHA-256 password hash (target_hash.txt) guarding the attacker's staging archive, along with a background clue (clue.txt) and a candidate password list (wordlist.txt).",
+    "title": "Chapter 4: Weak Links",
+    "type": "story"
+}
