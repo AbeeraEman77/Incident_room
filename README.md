@@ -196,8 +196,12 @@ Incident_room/
 ### Option 1: Quick Play (Recommended for Players — No Setup Required)
 
 1. Locate or download **`IncidentRoom.exe`** (`C:\Projects\Incident_room\IncidentRoom.exe`).
-2. Double-click **`IncidentRoom.exe`** directly from Windows Explorer.
-   - No terminal window, Qt installation, or external `challenges/` folder is required.
+2. Double-click **`IncidentRoom.exe`** from Windows Explorer, or run it from PowerShell (no `PATH` or Qt setup required):
+   ```powershell
+   cd C:\Projects\Incident_room
+   .\IncidentRoom.exe
+   ```
+   - No Qt installation or external `challenges/` folder is required.
    - On first launch, it unpacks its bundled Qt runtime and built-in challenges into `%LOCALAPPDATA%\IncidentRoomProject\Incident Room\runtime\<tag>\`.
    - Your analyst profiles, progress, scores, and custom editor challenges are saved offline in `%LOCALAPPDATA%\IncidentRoomProject\Incident Room\incident_room.db` and `challenges\`.
 
@@ -236,6 +240,7 @@ The build automatically compiles `incident_core`, `incident_ui`, `incident_room.
 
 - **Run `build\incident_room.exe` directly from PowerShell:**
   ```powershell
+  cd C:\Projects\Incident_room
   $env:PATH = "C:\Qt\6.12.1\mingw_64\bin;C:\Qt\Tools\mingw1510_64\bin;" + $env:PATH
   .\build\incident_room.exe
   ```
